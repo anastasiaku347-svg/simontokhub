@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Simontok Hub 18+ — Video Dewasa Terbaru</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<style>
+  :root{
+    --bg:#000000; --bg-2:#0d0d0d; --panel:#1b1b1b; --panel-2:#272727;
+    --line:#333333; --text:#ffffff; --muted:#cccccc; --faint:#999999;
+    --accent:#ff9900; --accent-2:#ffa31a; --ok:#5cb85c; --red:#e50914;
+    --shadow:0 10px 30px rgba(0,0,0,.55); --radius:4px;
+  }
+  body.light{
+    --bg:#f4f4f4; --bg-2:#ffffff; --panel:#ffffff; --panel-2:#eeeeee;
+    --line:#dddddd; --text:#111111; --muted:#444444; --faint:#777777;
+    --shadow:0 10px 26px rgba(0,0,0,.12);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;transition:background .3s,color .3s;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  a{color:inherit}
+  ::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#444;border-radius:99px;border:2px solid var(--bg)}
+
+  /* ===== Header hitam ala tube site ===== */
+  .ph-header{background:#000;border-bottom:1px solid #1f1f1f;color:#fff;position:sticky;top:0;z-index:60}
+  .header-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;gap:22px;padding:12px 20px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:7px;text-decoration:none;font-size:31px;font-weight:700;letter-spacing:-1.5px;line-height:1;flex:none;color:#fff;background:none;border:0;padding:4px 0}
+  .logo .logo-box{background:var(--accent);color:#000;border-radius:4px;padding:2px 7px 3px;letter-spacing:-1px}
+  .logo .logo-age{font-size:12px;font-weight:700;color:var(--accent);border:1.5px solid var(--accent);border-radius:99px;padding:2px 6px;letter-spacing:0;margin-left:3px}
+  .search{flex:1;min-width:220px;max-width:640px;display:flex;align-items:stretch;background:#1b1b1b;border:1px solid #444;border-radius:4px;overflow:hidden;height:42px}
+  .search:focus-within{border-color:var(--accent)}
+  .search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;padding:0 14px;font-size:15px}
+  .search input::placeholder{color:#999}
+  .search-btn{width:56px;flex:none;border:0;background:var(--accent);color:#000;display:grid;place-items:center}
+  .search-btn:hover{background:var(--accent-2)}
+  .search-btn svg{width:20px;height:20px}
+  .header-actions{display:flex;align-items:center;gap:10px;margin-left:auto;flex-wrap:wrap}
+  .h-btn{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:4px;border:1px solid #444;background:#1b1b1b;color:#ddd;font-weight:700;font-size:13.5px}
+  .h-btn:hover{border-color:#777;color:#fff}
+  .h-btn svg{width:17px;height:17px}
+  .h-btn.premium{background:var(--accent);border-color:var(--accent);color:#000;text-transform:uppercase;letter-spacing:.02em}
+  .h-btn.premium:hover{background:var(--accent-2)}
+  .icon-btn{position:relative;width:40px;height:40px;flex:none;border-radius:4px;border:1px solid #444;background:#1b1b1b;color:#ddd;display:grid;place-items:center}
+  .icon-btn:hover{color:#fff;border-color:#777}
+  .icon-btn svg{width:18px;height:18px}
+  .icon-btn .dot{position:absolute;top:7px;right:8px;width:8px;height:8px;border-radius:99px;background:var(--red);border:2px solid #1b1b1b}
+  .avatar{width:40px;height:40px;flex:none;border-radius:4px;border:0;background:var(--accent);color:#000;font-weight:800;font-size:16px;display:grid;place-items:center}
+  .notif-wrap{position:relative}
+  .notif-panel{position:absolute;right:0;top:50px;width:330px;max-width:88vw;background:#1b1b1b;border:1px solid #444;border-radius:6px;box-shadow:var(--shadow);padding:10px;z-index:80;display:none;color:#fff}
+  .notif-panel.open{display:block;animation:pop .18s ease}
+  .notif-panel h4{margin:6px 8px 10px;font-size:14px}
+  .notif-item{display:flex;gap:11px;padding:10px 8px;border-radius:4px}
+  .notif-item:hover{background:#272727}
+  .notif-item .n-ico{width:36px;height:36px;flex:none;border-radius:4px;display:grid;place-items:center;background:rgba(255,153,0,.15);color:var(--accent)}
+  .notif-item .n-ico svg{width:17px;height:17px}
+  .notif-item p{margin:0;font-size:13px;line-height:1.45;color:#ddd}
+  .notif-item small{color:#999;font-size:11.5px}
+  @keyframes pop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+  /* ===== Nav menu atas ===== */
+  .ph-nav{background:#1b1b1b;border-bottom:1px solid #333;position:sticky;top:66px;z-index:55}
+  body.light .ph-nav{background:#222}
+  .nav-inner{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:stretch;padding:0 12px}
+  .nav-inner button{background:none;border:0;border-bottom:3px solid transparent;color:#ccc;font-weight:700;font-size:13.5px;text-transform:uppercase;letter-spacing:.03em;padding:13px 16px;display:inline-flex;align-items:center;gap:8px}
+  .nav-inner button svg{width:16px;height:16px}
+  .nav-inner button:hover{background:#272727;color:#fff}
+  .nav-inner button.active{color:var(--accent);border-bottom-color:var(--accent)}
+  .nav-inner .badge{background:var(--accent);color:#000;font-size:11px;font-weight:800;border-radius:99px;padding:1px 7px}
+  .nav-live{margin-left:auto;color:#ff4d4d!important}
+  .nav-live i{width:8px;height:8px;border-radius:99px;background:#ff2222;animation:blink 1.2s infinite;display:inline-block}
+  @keyframes blink{50%{opacity:.25}}
+
+  /* ===== Layout ===== */
+  .layout{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;padding:22px 20px 40px;align-items:start}
+  .main{min-width:0}
+  h1.page-title{font-size:24px;font-weight:700;margin:2px 0 6px;color:var(--text)}
+  h1.page-title span{color:var(--accent)}
+  .page-sub{color:var(--faint);font-size:13.5px;margin:0 0 16px}
+
+  /* Tab sortir */
+  .sort-tabs{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--line);margin-bottom:16px}
+  .sort-tabs button{background:none;border:0;border-bottom:3px solid transparent;color:var(--faint);font-weight:700;font-size:14px;padding:10px 16px;margin-bottom:-1px}
+  .sort-tabs button:hover{color:var(--text)}
+  .sort-tabs button.active{color:var(--accent);border-bottom-color:var(--accent)}
+
+  /* Chip kategori */
+  .cat-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:99px;padding:7px 15px;font-weight:700;font-size:13px;transition:.15s}
+  .chip:hover{color:var(--accent);border-color:var(--accent)}
+  .chip.active{background:var(--accent);border-color:var(--accent);color:#000}
+
+  /* ===== Grid video 16:9 ===== */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:22px 16px}
+  .vcard{cursor:pointer;min-width:0}
+  .vthumb{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;color:#fff;background:#222}
+  .vthumb::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 170px at 85% 0%,rgba(255,255,255,.30),transparent 60%),linear-gradient(0deg,rgba(0,0,0,.68),transparent 55%)}
+  .vthumb .vt-title{position:absolute;left:12px;bottom:10px;right:64px;font-weight:800;font-size:17px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+  .vthumb .vt-genre{position:absolute;left:12px;top:10px;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+  .vthumb .duration{position:absolute;right:7px;bottom:7px;background:rgba(0,0,0,.82);color:#fff;font-size:12px;font-weight:700;padding:2px 6px;border-radius:3px;font-variant-numeric:tabular-nums}
+  .vthumb .quality{position:absolute;right:7px;top:7px;background:var(--accent);color:#000;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:3px}
+  .vthumb .age-chip{position:absolute;left:12px;top:30px;background:var(--red);color:#fff;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:3px}
+  .vthumb .play-fab{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(.85);width:52px;height:52px;border-radius:99px;background:rgba(255,153,0,.95);display:grid;place-items:center;opacity:0;transition:.18s}
+  .vthumb .play-fab svg{width:22px;height:22px;color:#000;margin-left:2px}
+  .vcard:hover .play-fab{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  .vcard:hover .vthumb{outline:2px solid var(--accent);outline-offset:-2px}
+  .add-btn{position:absolute;top:32px;right:7px;width:32px;height:32px;border-radius:4px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;z-index:3}
+  .add-btn svg{width:16px;height:16px}
+  .add-btn:hover{background:var(--accent);color:#000}
+  .add-btn.added{background:var(--ok);border-color:transparent;color:#fff}
+  .vbody{padding:9px 2px 0}
+  .vbody h3{margin:0 0 5px;font-size:14.5px;line-height:1.35;font-weight:700;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:39px}
+  .vcard:hover .vbody h3{color:var(--accent)}
+  .vmeta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--faint);align-items:center}
+  .vmeta .channel{color:var(--muted);font-weight:700}
+  .vmeta .channel:hover{color:var(--accent)}
+  .vmeta .like{color:var(--ok);font-weight:700;display:inline-flex;align-items:center;gap:4px}
+  .vmeta .like svg{width:13px;height:13px}
+  .progress{height:4px;border-radius:99px;background:var(--panel-2);margin-top:8px;overflow:hidden}
+  .progress i{display:block;height:100%;background:var(--accent)}
+
+  /* Section */
+  .section{margin-top:36px}
+  .section-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .section-head h2{font-size:20px;margin:0;font-weight:700}
+  .section-head h2 span{color:var(--accent)}
+  .section-head .sub{color:var(--faint);font-size:12.5px;margin-top:3px}
+  .view-more{background:none;border:0;color:var(--accent);font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:4px;padding:8px 2px;flex:none}
+  .view-more:hover{text-decoration:underline}
+  .view-more svg{width:16px;height:16px}
+
+  /* Pagination */
+  .pagination{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:34px 0 4px}
+  .pagination button{min-width:42px;height:42px;padding:0 14px;border-radius:4px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font-weight:700;font-size:14px}
+  .pagination button:hover{border-color:var(--accent);color:var(--accent)}
+  .pagination button.active{background:var(--accent);border-color:var(--accent);color:#000}
+
+  /* Iklan */
+  .ad-slot{display:flex;flex-direction:column;align-items:center;gap:7px;overflow:hidden}
+  .ad-label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--faint)}
+  .ad-horizontal{margin-top:32px;background:var(--panel);border:1px dashed var(--line);border-radius:6px;padding:16px 10px 12px;min-height:136px;justify-content:center}
+  .ad-horizontal iframe{max-width:100%}
+  .ad-box{background:var(--panel);border:1px dashed var(--line);border-radius:6px;padding:14px 8px 10px;min-height:296px;justify-content:center}
+  .ad-box iframe{max-width:100%}
+
+  /* Rail kanan */
+  .rail{display:flex;flex-direction:column;gap:28px;min-width:0;position:sticky;top:130px}
+  .rail h3{font-size:16px;margin:0 0 13px;padding-bottom:9px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+  .rail h3 svg{width:17px;height:17px;color:var(--accent)}
+  .rail-list{display:flex;flex-direction:column;gap:4px}
+  .rail-item{display:flex;align-items:center;gap:11px;padding:7px;border-radius:4px;cursor:pointer;border:0;background:none;width:100%;text-align:left;color:var(--text)}
+  .rail-item:hover{background:var(--panel)}
+  .rail-item:hover h4{color:var(--accent)}
+  .rthumb{width:104px;aspect-ratio:16/9;flex:none;border-radius:3px;position:relative;overflow:hidden;color:#fff}
+  .rthumb::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 60%)}
+  .rthumb .duration{position:absolute;right:4px;bottom:4px;background:rgba(0,0,0,.85);font-size:10.5px;font-weight:700;padding:1px 5px;border-radius:2px}
+  .rail-info{min-width:0;flex:1}
+  .rail-info h4{margin:0 0 4px;font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .rail-info p{margin:0;font-size:12px;color:var(--faint)}
+  .rail-info .like{color:var(--ok);font-weight:700}
+  .cat-list{display:flex;flex-direction:column}
+  .cat-list button{display:flex;justify-content:space-between;align-items:center;background:none;border:0;border-bottom:1px solid var(--line);color:var(--muted);padding:10px 4px;font-size:14px;font-weight:700;text-align:left}
+  .cat-list button:hover{color:var(--accent)}
+  .cat-list button span{color:var(--faint);font-size:12px;font-weight:400}
+  .rail-empty{background:var(--panel);border:1px dashed var(--line);border-radius:6px;padding:18px 14px;text-align:center;color:var(--faint);font-size:13px;line-height:1.55}
+  .rail-empty p{margin:0 0 12px}
+  .rail-empty .btn{padding:9px 13px;font-size:13px}
+  .pagination[hidden]{display:none}
+
+  /* Halaman dinamis */
+  .page-head{margin:2px 0 20px}
+  .page-head h2{font-size:24px;margin:0 0 6px}
+  .page-head h2 span{color:var(--accent)}
+  .page-head p{margin:0;color:var(--faint);font-size:13.5px;line-height:1.6;max-width:640px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .empty{background:var(--panel);border:1px dashed var(--line);border-radius:6px;padding:50px 24px;text-align:center;color:var(--faint)}
+  .empty svg{width:42px;height:42px;color:var(--faint);margin-bottom:13px}
+  .empty h3{margin:0 0 8px;color:var(--text);font-size:17px;border:0;padding:0}
+  .empty p{margin:0 auto 20px;max-width:400px;line-height:1.6;font-size:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:4px;padding:11px 18px;font-weight:700;font-size:14px;transition:.15s;text-decoration:none}
+  .btn svg{width:17px;height:17px}
+  .btn-primary{background:var(--accent);color:#000}
+  .btn-primary:hover{background:var(--accent-2)}
+  .btn-ghost{background:var(--panel-2);color:var(--text);border:1px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .list-rows{display:flex;flex-direction:column;gap:10px}
+  .row-card{display:flex;align-items:center;gap:15px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px;flex-wrap:wrap}
+  .row-card .grow{flex:1;min-width:180px}
+  .row-card h4{margin:0 0 4px;font-size:15px}
+  .row-card p{margin:0;color:var(--faint);font-size:13px;line-height:1.55}
+  .thumb{width:132px;aspect-ratio:16/9;flex:none;border-radius:3px;position:relative;overflow:hidden;color:#fff}
+  .thumb::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 62%)}
+  .thumb span{position:absolute;left:8px;bottom:6px;right:8px;font-weight:800;font-size:11.5px;line-height:1.15}
+  .person-ava{width:52px;height:52px;flex:none;border-radius:4px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;position:relative}
+  .person-ava .online{position:absolute;right:-2px;bottom:-2px;width:13px;height:13px;border-radius:99px;background:var(--ok);border:2.5px solid var(--panel)}
+  .person-ava .offline{position:absolute;right:-2px;bottom:-2px;width:13px;height:13px;border-radius:99px;background:#888;border:2.5px solid var(--panel)}
+  .stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px;margin-bottom:26px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:19px}
+  .stat .num{font-size:28px;font-weight:800;color:var(--accent)}
+  .stat .lbl{color:var(--faint);font-size:12.5px;font-weight:700;margin-top:4px}
+  .setting-row{display:flex;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:17px;flex-wrap:wrap}
+  .switch{position:relative;width:52px;height:30px;flex:none;border-radius:99px;border:0;background:#444;transition:.2s}
+  .switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:99px;background:#fff;transition:.2s}
+  .switch.on{background:var(--accent)}
+  .switch.on::after{left:25px}
+  .select{background:var(--panel-2);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:10px 14px;font-weight:700;min-height:44px}
+  .party-live{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;color:#ff4d4d;text-transform:uppercase;letter-spacing:.07em}
+  .party-live i{width:8px;height:8px;border-radius:99px;background:#ff2222;animation:blink 1.2s infinite}
+
+  /* Footer */
+  .ph-footer{background:#0d0d0d;border-top:1px solid #222;color:#999;margin-top:10px}
+  .footer-inner{max-width:1400px;margin:0 auto;padding:36px 20px 26px}
+  .footer-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:28px;margin-bottom:30px}
+  .footer-cols h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 13px}
+  .footer-cols button{display:block;background:none;border:0;color:#999;font-size:13.5px;padding:4px 0;text-align:left}
+  .footer-cols button:hover{color:var(--accent)}
+  .footer-bottom{border-top:1px solid #222;padding-top:20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:12.5px;line-height:1.6}
+  .rta{display:inline-grid;place-items:center;border:2px solid #666;color:#ccc;font-weight:800;border-radius:4px;padding:5px 9px;font-size:12px}
+
+  /* Modal player */
+  .modal-backdrop{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:16px}
+  .modal-backdrop.open{display:flex;animation:fade .2s ease}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .modal{width:min(940px,100%);max-height:94vh;overflow-y:auto;background:#111;border:1px solid #333;border-radius:6px;box-shadow:0 40px 90px rgba(0,0,0,.8);animation:zoom .22s ease;color:#fff}
+  @keyframes zoom{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+  .player{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+  .player-scene{position:absolute;inset:-12%;background-size:200% 200%;animation:drift 14s ease-in-out infinite alternate}
+  @keyframes drift{from{background-position:0% 40%;transform:scale(1)}to{background-position:100% 60%;transform:scale(1.08)}}
+  .player::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 32%,rgba(0,0,0,.75) 100%)}
+  .player-title{position:absolute;left:0;bottom:0;z-index:2;padding:24px 28px;pointer-events:none;max-width:72%}
+  .player-title .pt-genre{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+  .player-title h3{font-size:clamp(28px,5vw,50px);margin:8px 0 7px;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.65)}
+  .player-title p{margin:0;color:#ddd;font-size:13.5px;font-weight:700}
+  .big-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:3;width:80px;height:80px;border-radius:99px;border:0;background:var(--accent);color:#000;display:grid;place-items:center;box-shadow:0 16px 42px rgba(255,153,0,.45);transition:.18s}
+  .big-play:hover{transform:translate(-50%,-50%) scale(1.07)}
+  .big-play svg{width:33px;height:33px;margin-left:3px}
+  .big-play.hidden-btn{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.85)}
+  .modal-close{position:absolute;top:13px;right:13px;z-index:5;width:42px;height:42px;border-radius:4px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.65);color:#fff;display:grid;place-items:center}
+  .modal-close svg{width:20px;height:20px}
+  .player-controls{padding:13px 18px 16px;background:#000}
+  .seek{width:100%;accent-color:var(--accent);height:26px;cursor:pointer}
+  .controls-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .ctl-btn{width:42px;height:42px;border-radius:4px;border:1px solid #333;background:#1b1b1b;color:#fff;display:grid;place-items:center}
+  .ctl-btn:hover{color:var(--accent);border-color:var(--accent)}
+  .ctl-btn svg{width:19px;height:19px}
+  .time-lbl{font-size:13px;font-weight:700;color:#ccc;font-variant-numeric:tabular-nums}
+  .vol{width:92px;accent-color:var(--accent)}
+  .modal-info{padding:6px 20px 22px;background:#111}
+  .modal-info h3{margin:0 0 7px;font-size:19px}
+  .modal-info p{margin:0 0 15px;color:#aaa;font-size:14px;line-height:1.65}
+  .modal-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .modal .btn-ghost{background:#272727;color:#fff;border-color:#444}
+
+  .player-video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:none;z-index:1}
+  .player.has-stream .player-video{display:block}
+  .player.has-stream .player-scene,.player.has-stream .player-title{display:none}
+  .player.has-stream::after{display:none}
+  .source-badge{position:absolute;top:13px;left:13px;z-index:5;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:3px}
+  .source-badge.ready{color:var(--accent);border-color:var(--accent)}
+  .player-state{position:absolute;inset:0;z-index:4;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:26px;background:rgba(0,0,0,.55);color:#fff}
+  .player-state.show{display:flex}
+  .player-state h4{margin:0;font-size:19px}
+  .player-state p{margin:0;color:#ddd;font-size:14px;line-height:1.6;max-width:460px}
+  .spinner{width:52px;height:52px;border-radius:99px;border:5px solid rgba(255,255,255,.25);border-top-color:var(--accent);animation:spin .8s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .player-state .state-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .player:has(.player-state.show) .big-play{opacity:0;pointer-events:none}
+  .stream-chip{display:inline-flex;align-items:center;gap:4px;font-weight:700}
+  .stream-chip svg{width:13px;height:13px}
+  .stream-chip.ready{color:var(--ok)}
+  .stream-chip.empty{color:var(--faint)}
+  .add-form{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px;margin-bottom:26px}
+  .add-form h3{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+  .add-form h3 svg{width:18px;height:18px;color:var(--accent)}
+  .add-form .form-sub{margin:0 0 16px;color:var(--faint);font-size:13px;line-height:1.6}
+  .form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  .form-grid .wide{grid-column:1/-1}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label{font-size:12.5px;font-weight:700;color:var(--muted)}
+  .field input,.field select{background:var(--panel-2);color:var(--text);border:1px solid var(--line);border-radius:4px;padding:11px 12px;font-size:14px;min-height:44px;width:100%}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:-1px}
+  .form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+  .form-note{font-size:12px;color:var(--faint)}
+  .btn-danger:hover{border-color:var(--red);color:#ff6b6b}
+
+  /* Toast */
+  .toasts{position:fixed;left:50%;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%);z-index:220;display:flex;flex-direction:column;align-items:center;gap:9px;width:min(430px,92vw);pointer-events:none}
+  .toast{display:flex;align-items:center;gap:11px;background:#1b1b1b;color:#fff;border:1px solid #444;border-left:4px solid var(--accent);border-radius:4px;padding:13px 16px;font-size:13.5px;font-weight:700;box-shadow:0 18px 44px rgba(0,0,0,.6);animation:toastIn .28s ease;width:100%}
+  .toast svg{width:18px;height:18px;color:var(--accent);flex:none}
+  .toast.out{opacity:0;transform:translateY(8px);transition:.3s}
+  @keyframes toastIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  /* Gerbang umur */
+  body.locked{overflow:hidden}
+  body.locked .page-wrap{filter:blur(14px) saturate(.7);pointer-events:none;user-select:none}
+  .age-gate{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.82)}
+  .age-gate.hidden{display:none}
+  .age-card{width:min(470px,100%);background:#111;border:1px solid #333;border-top:4px solid var(--accent);border-radius:6px;padding:36px 32px;text-align:center;color:#fff;box-shadow:0 40px 90px rgba(0,0,0,.85);animation:zoom .26s ease}
+  .age-logo{font-size:34px;font-weight:700;letter-spacing:-1.5px;margin-bottom:18px}
+  .age-logo .logo-box{background:var(--accent);color:#000;border-radius:4px;padding:2px 8px}
+  .age-badge{display:inline-grid;place-items:center;width:80px;height:80px;border-radius:99px;border:3px solid var(--red);color:#fff;font-weight:800;font-size:26px;background:rgba(229,9,20,.12);margin-bottom:18px}
+  .age-card h2{font-size:24px;margin:0 0 11px}
+  .age-card p{margin:0 0 24px;color:#bbb;line-height:1.65;font-size:14.5px}
+  .age-actions{display:flex;flex-direction:column;gap:10px}
+  .age-actions .btn{padding:15px 18px;font-size:15px;text-transform:uppercase}
+  .age-exit{background:#272727;color:#ddd;border:1px solid #444}
+  .age-note{margin-top:18px!important;font-size:12px!important;color:#888!important}
+
+  @media (max-width:1080px){
+    .layout{grid-template-columns:minmax(0,1fr)}
+    .rail{position:static}
+    .ph-nav{top:0;position:static}
+    .ph-header{position:static}
+  }
+  @media (max-width:640px){
+    .header-inner{gap:12px;padding:12px 14px}
+    .logo{font-size:24px}
+    .search{order:3;flex-basis:100%;max-width:none}
+    .header-actions{margin-left:auto}
+    .h-btn .h-label{display:none}
+    .h-btn{padding:0 11px}
+    .nav-inner{padding:0 4px}
+    .nav-inner button{padding:11px 10px;font-size:12px}
+    .nav-live{margin-left:0}
+    .layout{padding:18px 14px 36px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:18px 12px}
+    .vbody h3{font-size:13.5px;min-height:36px}
+    .vthumb .vt-title{font-size:14px;right:52px}
+    .player-title{padding:15px 16px;max-width:70%}
+    .player-title h3{font-size:23px}
+    .big-play{width:60px;height:60px;left:82%}
+    .rthumb{width:92px}
+    .player-state{gap:8px;padding:34px 14px 12px}
+    .player-state h4{font-size:16px}
+    .player-state p{font-size:12.5px;line-height:1.45}
+    .player-state .btn{padding:9px 13px;font-size:13px}
+    .spinner{width:38px;height:38px;border-width:4px}
+    .vol{width:64px}
+    .ctl-btn{width:38px;height:38px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body class="locked">
+<div class="page-wrap">
+
+  <!-- ============ HEADER ============ -->
+  <header class="ph-header">
+    <div class="header-inner">
+      <button class="logo" data-page="home" aria-label="Simontok Hub beranda">Simontok<span class="logo-box">Hub</span><span class="logo-age">18+</span></button>
+
+      <label class="search">
+        <input type="search" id="searchInput" placeholder="Cari video dewasa…" autocomplete="off" aria-label="Cari video">
+        <button class="search-btn" id="searchBtn" aria-label="Cari"><i data-lucide="search"></i></button>
+      </label>
+
+      <div class="header-actions">
+        <button class="h-btn" id="uploadBtn"><i data-lucide="upload"></i><span class="h-label">Upload</span></button>
+        <button class="h-btn premium" id="premiumBtn"><i data-lucide="crown"></i><span class="h-label">Premium</span></button>
+        <button class="h-btn" id="nightBtn" aria-label="Ganti tema malam atau siang"><i data-lucide="moon"></i><span class="h-label" id="nightLabel">Night</span></button>
+        <div class="notif-wrap">
+          <button class="icon-btn" id="notifBtn" aria-label="Notifikasi"><i data-lucide="bell"></i><span class="dot" id="notifDot"></span></button>
+          <div class="notif-panel" id="notifPanel">
+            <h4>Notifikasi</h4>
+            <div class="notif-item">
+              <div class="n-ico"><i data-lucide="flame"></i></div>
+              <div><p>Katalog masih kosong. Tambahkan video pertamamu lewat menu <b>Media</b>.</p><small>Baru saja</small></div>
+            </div>
+            <div class="notif-item">
+              <div class="n-ico"><i data-lucide="users"></i></div>
+              <div><p>Ajak temanmu nobar lewat menu <b>Live Parties</b>.</p><small>1 jam lalu</small></div>
+            </div>
+            <div class="notif-item">
+              <div class="n-ico"><i data-lucide="calendar-clock"></i></div>
+              <div><p>Video yang kamu tambah lewat URL tersimpan di perangkat ini.</p><small>Kemarin</small></div>
+            </div>
+          </div>
+        </div>
+        <button class="avatar" id="avatarBtn" aria-label="Profil Brian">B</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ NAV MENU ============ -->
+  <nav class="ph-nav" aria-label="Menu utama">
+    <div class="nav-inner" id="mainNav">
+      <button data-page="home" class="active"><i data-lucide="home"></i>Home</button>
+      <button data-page="discovery"><i data-lucide="monitor-play"></i>Videos</button>
+      <button data-page="categories"><i data-lucide="layout-grid"></i>Kategori</button>
+      <button data-page="watchlist"><i data-lucide="bookmark"></i>Watch List<span class="badge" id="watchBadge" hidden>0</span></button>
+      <button data-page="coming"><i data-lucide="calendar-clock"></i>Coming Soon</button>
+      <button data-page="friends"><i data-lucide="users"></i>Friends</button>
+      <button data-page="media"><i data-lucide="folder-play"></i>Media</button>
+      <button data-page="setting"><i data-lucide="settings"></i>Setting</button>
+      <button data-page="parties" class="nav-live"><i></i>Live Parties</button>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <!-- ============ KONTEN UTAMA ============ -->
+    <main class="main">
+      <section id="pageHome">
+        <h1 class="page-title">Video Dewasa <span>Terbaru</span> di Indonesia</h1>
+        <p class="page-sub">Video 18+ kualitas HD &amp; 4K, khusus penonton dewasa. Belum ada video? Tambahkan videomu sendiri lewat menu Media.</p>
+
+        <div class="sort-tabs" id="sortTabs" role="tablist" aria-label="Urutkan video">
+          <button data-sort="new" class="active">Terbaru</button>
+          <button data-sort="views">Paling Banyak Ditonton</button>
+          <button data-sort="rating">Rating Tertinggi</button>
+          <button data-sort="long">Durasi Terlama</button>
+        </div>
+
+        <div class="cat-row" aria-label="Kategori populer">
+          <button class="chip" data-cat="Amateur">Amateur</button>
+          <button class="chip" data-cat="Couples">Couples</button>
+          <button class="chip" data-cat="Romance">Romance 18+</button>
+          <button class="chip" data-cat="Solo">Solo</button>
+          <button class="chip" data-cat="Roleplay">Roleplay</button>
+          <button class="chip" data-cat="Massage">Massage</button>
+          <button class="chip" data-cat="Lingerie">Lingerie</button>
+          <button class="chip" data-cat="Thriller">Erotic Thriller</button>
+        </div>
+
+        <div class="grid" id="newGrid"></div>
+
+        <div class="pagination" id="pagination">
+          <button data-pagenum="1" class="active">1</button>
+          <button data-pagenum="2">2</button>
+          <button data-pagenum="3">3</button>
+          <button data-pagenum="next">Berikutnya &rsaquo;</button>
+        </div>
+
+        <!-- ===== IKLAN BANNER HORIZONTAL (di bawah Video Terbaru / New Release) ===== -->
+        <div class="ad-slot ad-horizontal" aria-label="Iklan">
+          <span class="ad-label">Advertisement</span>
+          <script>
+            atOptions = {
+              'key' : '73a4c3e3b3d29a98bb0ca1c22d7f055e',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://carwheelcn.com/22/73a4c3e3b3d29a98bb0ca1c22d7f055e"></script>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <div>
+              <h2>Continue <span>Watching</span></h2>
+              <div class="sub">Lanjutkan dari posisi terakhir kamu berhenti</div>
+            </div>
+            <button class="view-more" data-goto="media">View More<i data-lucide="chevron-right"></i></button>
+          </div>
+          <div class="grid" id="continueGrid"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <div>
+              <h2>Video <span>Trending</span> Hari Ini</h2>
+              <div class="sub">Paling banyak ditonton di Indonesia hari ini</div>
+            </div>
+            <button class="view-more" id="viewMoreBtn">View More<i data-lucide="chevron-right"></i></button>
+          </div>
+          <div class="grid" id="trendingGrid"></div>
+        </div>
+      </section>
+
+      <section id="pageDynamic" hidden></section>
+    </main>
+
+    <!-- ============ SIDEBAR KANAN ============ -->
+    <aside class="rail">
+      <div>
+        <h3><i data-lucide="flame"></i>Video Populer</h3>
+        <div class="rail-list" id="popularList"></div>
+      </div>
+
+      <!-- ===== IKLAN BANNER KOTAK (antara Popular Movies dan Favorites) ===== -->
+      <div class="ad-slot ad-box" aria-label="Iklan">
+        <span class="ad-label">Advertisement</span>
+        <script>
+          atOptions = {
+            'key' : '489b96cec14afc0f0f9b43161a19e5b1',
+            'format' : 'iframe',
+            'height' : 250,
+            'width' : 300,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://carwheelcn.com/22/489b96cec14afc0f0f9b43161a19e5b1"></script>
+      </div>
+
+      <div>
+        <h3><i data-lucide="heart"></i>Favorites</h3>
+        <div class="rail-list" id="favList"></div>
+      </div>
+
+      <div>
+        <h3><i data-lucide="layout-grid"></i>Kategori Populer</h3>
+        <div class="cat-list" id="catList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="ph-footer">
+    <div class="footer-inner">
+      <div class="footer-cols">
+        <div>
+          <h4>Informasi</h4>
+          <button data-goto="discovery">Semua Video</button>
+          <button data-goto="categories">Kategori</button>
+          <button data-goto="coming">Coming Soon</button>
+          <button id="footerPremiumBtn">Simontok Hub Premium</button>
+        </div>
+        <div>
+          <h4>Akun Saya</h4>
+          <button data-goto="watchlist">Watch List</button>
+          <button data-goto="media">Media Library</button>
+          <button data-goto="friends">Friends</button>
+          <button data-goto="parties">Live Parties</button>
+        </div>
+        <div>
+          <h4>Bantuan</h4>
+          <button data-goto="setting">Pengaturan</button>
+          <button data-toast="Hubungi dukungan lewat menu Setting.">Hubungi Kami</button>
+          <button data-toast="Syarat layanan: khusus pengguna 18 tahun ke atas.">Syarat Layanan</button>
+          <button data-toast="Kebijakan privasi: mode privat tidak menyimpan riwayat.">Kebijakan Privasi</button>
+        </div>
+        <div>
+          <h4>Konten Dewasa</h4>
+          <button data-toast="Semua model dalam katalog ini berusia 18 tahun ke atas.">Pernyataan 18+</button>
+          <button data-toast="Laporkan konten lewat tombol Bagikan di pemutar video.">Laporkan Konten</button>
+          <button data-toast="Kontrol orang tua tersedia di menu Setting.">Kontrol Orang Tua</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="rta">RTA<br>18+</span>
+        <span>Simontok Hub 18+ adalah situs video khusus dewasa. Semua orang yang tampil dalam katalog ini berusia 18 tahun atau lebih. Jika kamu belum cukup umur menurut hukum di wilayahmu, segera tinggalkan situs ini.<br>&copy; 2027 Simontok Hub. Seluruh hak cipta dilindungi.</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ============ GERBANG UMUR 18+ ============ -->
+<div class="age-gate" id="ageGate" role="dialog" aria-modal="true" aria-label="Verifikasi umur">
+  <div class="age-card">
+    <div class="age-logo">Simontok<span class="logo-box">Hub</span></div>
+    <div class="age-badge">18+</div>
+    <h2>Situs Khusus Dewasa</h2>
+    <p id="ageText">Situs ini berisi konten khusus dewasa. Kamu harus berusia minimal 18 tahun (atau usia dewasa menurut hukum di wilayahmu) untuk masuk.</p>
+    <div class="age-actions">
+      <button class="btn btn-primary" id="ageYesBtn"><i data-lucide="shield-check"></i>Saya Sudah 18 Tahun — Masuk</button>
+      <button class="btn age-exit" id="ageNoBtn">Saya Belum 18 Tahun — Keluar</button>
+    </div>
+    <p class="age-note">Dengan masuk, kamu menyetujui Syarat Layanan dan Kebijakan Privasi Simontok Hub 18+.</p>
+  </div>
+</div>
+
+<!-- ============ MODAL VIDEO PLAYER ============ -->
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-label="Pemutar video">
+  <div class="modal">
+    <div class="player" id="playerBox">
+      <div class="player-scene" id="playerScene"></div>
+      <video class="player-video" id="realVideo" playsinline preload="metadata"></video>
+      <span class="source-badge" id="sourceBadge">Belum ada link</span>
+      <div class="player-state" id="playerLoading" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <h4>Memuat streaming…</h4>
+        <p>Menyambungkan ke sumber video. Kalau lama, periksa koneksi atau link streaming-nya.</p>
+      </div>
+      <div class="player-state" id="playerError" aria-live="polite">
+        <h4 id="playerErrorTitle">Belum ada link streaming</h4>
+        <p id="playerErrorText">Video ini belum diisi link streaming. Tempel link MP4 atau HLS (.m3u8) legal milikmu lewat form Tambah Video via URL, atau isi field streamUrl di kode.</p>
+        <div class="state-actions">
+          <button class="btn btn-primary" id="playerRetryBtn"><i data-lucide="rotate-ccw"></i>Coba Lagi</button>
+          <button class="btn btn-ghost" id="playerAddLinkBtn"><i data-lucide="link"></i>Tambah Link</button>
+        </div>
+      </div>
+      <div class="player-title">
+        <div class="pt-genre" id="playerGenre">18+</div>
+        <h3 id="playerTitle">Belum Ada Video</h3>
+        <p id="playerMeta">Tambahkan video lewat menu Media</p>
+      </div>
+      <button class="big-play" id="bigPlayBtn" aria-label="Putar video"><i data-lucide="play"></i></button>
+      <button class="modal-close" id="modalCloseBtn" aria-label="Tutup pemutar"><i data-lucide="x"></i></button>
+    </div>
+    <div class="player-controls">
+      <input type="range" class="seek" id="seekBar" min="0" max="100" value="0" step="0.1" aria-label="Posisi video">
+      <div class="controls-row">
+        <button class="ctl-btn" id="playPauseBtn" aria-label="Putar atau jeda"><i data-lucide="play"></i></button>
+        <button class="ctl-btn" id="backBtn" aria-label="Mundur 10 detik"><i data-lucide="rotate-ccw"></i></button>
+        <button class="ctl-btn" id="fwdBtn" aria-label="Maju 10 detik"><i data-lucide="rotate-cw"></i></button>
+        <span class="time-lbl"><span id="timeNow">0:00</span> / <span id="timeTotal">38:00</span></span>
+        <div style="flex:1"></div>
+        <button class="ctl-btn" id="muteBtn" aria-label="Suara"><i data-lucide="volume-2"></i></button>
+        <input type="range" class="vol" id="volBar" min="0" max="100" value="80" aria-label="Volume">
+        <button class="ctl-btn" id="fullBtn" aria-label="Layar penuh"><i data-lucide="maximize"></i></button>
+      </div>
+    </div>
+    <div class="modal-info">
+      <h3 id="modalTitle">Belum Ada Video</h3>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="modalWatchBtn"><i data-lucide="play"></i>Watch Sekarang</button>
+        <button class="btn btn-ghost" id="modalAddBtn"><i data-lucide="plus"></i>My List</button>
+        <button class="btn btn-ghost" id="modalShareBtn"><i data-lucide="share-2"></i>Bagikan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+/* ================================================================
+   Simontok Hub 18+ — tube-style streaming (single-file, zero-config)
+   ================================================================ */
+var DIRECT_LINK = "https://apiguinee.org/4/9db7ff2eebd42c1bdf0eb3199cbaec03";
+
+/* ================================================================
+   KONFIGURASI SUMBER STREAMING 18+ — EDIT DI SINI
+   Setiap judul punya dua field yang tinggal kamu isi:
+     streamUrl : link streaming legal milikmu, format MP4 atau
+                 HLS (.m3u8). Contoh:
+                 streamUrl:"https://cdn.situsmu.com/video/judul.mp4"
+                 streamUrl:"https://cdn.situsmu.com/video/judul.m3u8"
+     posterUrl : link gambar poster/thumbnail (opsional).
+   Kosongkan ("") kalau belum ada linknya; pemutar akan menampilkan
+   petunjuk untuk menempel link lewat form di halaman Media.
+   ================================================================ */
+/* KATALOG KOSONG — isi sendiri videomu di sini agar tampil untuk semua
+   pengunjung, atau tambahkan lewat form "Tambah Video via URL" di menu
+   Media (tersimpan di perangkat itu saja). Contoh format satu entri:
+
+  {
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/X6v2YyVNX.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  }
+
+   tag bisa "new" (Video Terbaru), "trending", "popular", atau "coming"
+   (Coming Soon). streamUrl menerima MP4 atau HLS (.m3u8); posterUrl
+   opsional. Salin blok contoh di atas ke dalam array di bawah ini. */
+var MOVIES = [
+   {
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/X6v2YyVNX.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+  {
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/X6v2YyVNX.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn2.vdozq.de/uukd1tipz.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn2.vdozq.de/csbrtiym6.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn2.vdozq.de/1zuq2cmfd.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/buQscigfA.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/oGOtkG2yq.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/9bV8hEnAB.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/jQ4piDo7n.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn2.videy.co/3kIEY75n1.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"cdn2.vdozq.de/csbrtiym6.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://assets.dofiles.net/hfzej8tf/457121001.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/uCfU0x5aw.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/CrvH8Hh9r.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/xBomKAhRT.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/Pcpc2bWDn.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://assets.dofiles.net/hfzej8tf/457121001.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/uCfU0x5aw.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/zPOSeAmbo.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/uCfU0x5aw.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/zPOSeAmbo.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/e1QTygH4m.mp4.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/jLVAM9VYb",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://assets.dofiles.net/hfzej8tf/457121001.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/9AJjlpxC8.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/GmjdsmRL6.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn2.acemming.com/qhVe.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/jLVAM9VYb.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/LISA6CbE9.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/5hQBrA51z.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://assets.dofiles.net/x78iowe1/030201577.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.videy.co/n1gTTorB1.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.videy.co/u6Otrtp51.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://cdn.aceimg.com/ALteqdcEt.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  },
+{
+    title:"video 1", genre:"Amateur", year:2027, rating:0,
+    dur:"12:34", mins:12, quality:"HD",
+    hue:["#2b0714","#c2183f","#ff7a9c"], tag:"new", progress:0,
+    streamUrl:"https://assets.dofiles.net/x78iowe1/030201577.mp4",
+    posterUrl:"https://cdn.situsmu.com/poster.jpg",
+    desc:"Deskripsi singkat videomu.",
+    views:0, like:100, ago:"Baru saja", channel:"Simontok Studio"
+  }
+];
+MOVIES.forEach(function(m,i){
+  m.id = i;
+  m.custom = false;
+  m.genre = m.genre || "Amateur";
+  m.year = m.year || 2027;
+  m.rating = m.rating || 0;
+  m.dur = m.dur || "--:--";
+  m.mins = m.mins || 0;
+  m.quality = m.quality || "HD";
+  m.hue = (Array.isArray(m.hue) && m.hue.length === 3) ? m.hue : ["#2b0714","#c2183f","#ff7a9c"];
+  m.tag = m.tag || "new";
+  m.progress = m.progress || 0;
+  m.streamUrl = m.streamUrl || "";
+  m.posterUrl = m.posterUrl || "";
+  m.desc = m.desc || "";
+  m.views = m.views || 0;
+  m.like = (typeof m.like === "number") ? m.like : 100;
+  m.ago = m.ago || "Baru saja";
+  m.channel = m.channel || "Simontok Studio";
+  m._origStreamUrl = m.streamUrl;
+  m._origPosterUrl = m.posterUrl;
+  m._origDur = m.dur;
+  m._origMins = m.mins;
+});
+
+/* ================================================================
+   PENYIMPANAN KATALOG DI PERANGKAT INI (localStorage)
+   - Video baru dari form Tambah Video via URL disimpan sebagai
+     daftar "custom".
+   - Link yang dipasang ke video katalog disimpan sebagai
+     "overrides" per judul.
+   Saat halaman dibuka, keduanya dimuat dan digabungkan dengan
+   katalog bawaan tanpa duplikat (dicek dari customId serta
+   kombinasi judul + URL streaming).
+   ================================================================ */
+var CATALOG_STORAGE_KEY = "simontokhub.catalog.v1";
+var PRESERVED_OVERRIDES = {};
+function isValidStreamUrl(url){
+  url = String(url || "").trim();
+  if (!url) return false;
+  var u;
+  try { u = new URL(url); } catch(e){ return false; }
+  if (u.protocol !== "http:" && u.protocol !== "https:") return false;
+  return /\.(mp4|m3u8)$/i.test(u.pathname);
+}
+function isValidPosterUrl(url){
+  url = String(url || "").trim();
+  if (!url) return true;
+  var u;
+  try { u = new URL(url); } catch(e){ return false; }
+  return u.protocol === "http:" || u.protocol === "https:";
+}
+function sanitizeCustomMovie(raw, index){
+  if (!raw || typeof raw !== "object") return null;
+  var title = String(raw.title || "").trim().slice(0, 160);
+  var url = String(raw.streamUrl || "").trim();
+  if (!title || !isValidStreamUrl(url)) return null;
+  var poster = String(raw.posterUrl || "").trim();
+  if (!isValidPosterUrl(poster)) poster = "";
+  var hueOk = Array.isArray(raw.hue) && raw.hue.length === 3 && raw.hue.every(function(c){
+    return /^#[0-9a-fA-F]{3,8}$/.test(String(c));
+  });
+  function num(v, fallback){ var n = Number(v); return isFinite(n) ? n : fallback; }
+  return {
+    id: 0,
+    custom: true,
+    customId: String(raw.customId || ("custom-" + index + "-" + title.toLowerCase().replace(/[^a-z0-9]+/g, "-"))).slice(0, 120),
+    title: title,
+    genre: String(raw.genre || "Amateur").trim().slice(0, 40) || "Amateur",
+    year: num(raw.year, 2027),
+    rating: num(raw.rating, 0),
+    dur: String(raw.dur || "--:--").slice(0, 12),
+    mins: Math.max(0, num(raw.mins, 0)),
+    quality: String(raw.quality || "HD").slice(0, 8),
+    hue: hueOk ? raw.hue.map(String) : ["#2b0714","#c2183f","#ff7a9c"],
+    tag: String(raw.tag || "new").slice(0, 20),
+    progress: Math.min(100, Math.max(0, num(raw.progress, 0))),
+    streamUrl: url,
+    posterUrl: poster,
+    desc: String(raw.desc || "Video streaming 18+ yang ditambahkan lewat URL oleh pemilik situs.").slice(0, 400),
+    views: Math.max(0, num(raw.views, 0)),
+    like: Math.min(100, Math.max(0, num(raw.like, 100))),
+    ago: String(raw.ago || "Baru saja").slice(0, 40),
+    channel: String(raw.channel || "Simontok Studio").trim().slice(0, 80) || "Simontok Studio"
+  };
+}
+function loadSavedCatalog(){
+  var raw = null;
+  try { raw = localStorage.getItem(CATALOG_STORAGE_KEY); } catch(e){ return; }
+  if (!raw) return;
+  var data;
+  try { data = JSON.parse(raw); } catch(e){ return; }
+  if (!data || typeof data !== "object") return;
+  var overrides = (data.overrides && typeof data.overrides === "object") ? data.overrides : {};
+  PRESERVED_OVERRIDES = overrides;
+  MOVIES.forEach(function(m){
+    var o = overrides[m.title] || overrides[String(m.id)];
+    if (!o || typeof o !== "object") return;
+    var url = String(o.streamUrl || "").trim();
+    if (url && isValidStreamUrl(url)) m.streamUrl = url;
+    var poster = String(o.posterUrl || "").trim();
+    if (poster && isValidPosterUrl(poster)) m.posterUrl = poster;
+    if (typeof o.dur === "string" && o.dur) m.dur = o.dur.slice(0, 12);
+    if (isFinite(Number(o.mins)) && Number(o.mins) > 0) m.mins = Number(o.mins);
+  });
+  var customList = Array.isArray(data.custom) ? data.custom.slice(0, 200) : [];
+  var seen = {};
+  MOVIES.forEach(function(m){
+    seen[m.title.toLowerCase() + "|" + String(m.streamUrl || "").toLowerCase()] = true;
+  });
+  customList.forEach(function(item, i){
+    var m = sanitizeCustomMovie(item, i);
+    if (!m) return;
+    var key = m.title.toLowerCase() + "|" + m.streamUrl.toLowerCase();
+    var idKey = "id:" + m.customId;
+    if (seen[key] || seen[idKey]) return;
+    seen[key] = true;
+    seen[idKey] = true;
+    m.id = MOVIES.length;
+    MOVIES.push(m);
+  });
+}
+function persistCatalog(){
+  var overrides = {};
+  for (var pk in PRESERVED_OVERRIDES) overrides[pk] = PRESERVED_OVERRIDES[pk];
+  var custom = [];
+  MOVIES.forEach(function(m){
+    if (m.custom){
+      custom.push({
+        customId: m.customId || "", title: m.title, genre: m.genre, year: m.year,
+        rating: m.rating, dur: m.dur, mins: m.mins, quality: m.quality, hue: m.hue,
+        tag: m.tag, progress: m.progress || 0, streamUrl: m.streamUrl,
+        posterUrl: m.posterUrl || "", desc: m.desc, views: m.views || 0,
+        like: m.like, ago: m.ago, channel: m.channel
+      });
+    } else if (m.streamUrl !== m._origStreamUrl || m.posterUrl !== m._origPosterUrl){
+      overrides[m.title] = {
+        streamUrl: m.streamUrl || "", posterUrl: m.posterUrl || "",
+        dur: m.dur, mins: m.mins
+      };
+    } else {
+      delete overrides[m.title];
+    }
+  });
+  try {
+    localStorage.setItem(CATALOG_STORAGE_KEY, JSON.stringify({version:1, overrides:overrides, custom:custom}));
+    return true;
+  } catch(e){ return false; }
+}
+loadSavedCatalog();
+
+var FRIENDS = [
+  {name:"Raka Pradana",  handle:"@raka",   color:"#7c3aed", online:true,  watching:""},
+  {name:"Sinta Maharani",handle:"@sinta",  color:"#db2777", online:true,  watching:""},
+  {name:"Dimas Aryo",    handle:"@dimas",  color:"#0369a1", online:true,  watching:""},
+  {name:"Putri Ayu",     handle:"@putri",  color:"#d97706", online:false, watching:"Terakhir aktif kemarin"},
+  {name:"Fajar Nugroho", handle:"@fajar",  color:"#15803d", online:false, watching:"Terakhir aktif kemarin"}
+];
+var PARTIES = [];
+
+var state = {
+  page:"home", sort:"new", pagenum:1, expanded:false, genre:"Semua",
+  watchlist:new Set(), favorites:new Set(), reminders:new Set(),
+  settings:{autoplay:true,notif:true,subs:true,adult:true,privacy:true,quality:"4K HDR",language:"Bahasa Indonesia"}
+};
+
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function icons(){ if (window.lucide) lucide.createIcons(); }
+function grad(m){ return "linear-gradient(140deg,"+m.hue[0]+" 0%,"+m.hue[1]+" 58%,"+m.hue[2]+" 135%)"; }
+function thumbStyle(m){
+  if (m.posterUrl){
+    var safe;
+    try { safe = new URL(m.posterUrl).href; } catch(e){ safe = String(m.posterUrl); }
+    safe = safe.replace(/["'<>\\]/g, function(c){ return encodeURIComponent(c); });
+    return "background-image:linear-gradient(0deg,rgba(0,0,0,.45),transparent 55%),url('"+safe+"');background-size:cover;background-position:center";
+  }
+  return "background:"+grad(m);
+}
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function fmtViews(v){
+  if (v >= 1000000) return (v/1000000).toFixed(1).replace(".",",") + " jt";
+  if (v >= 1000) return Math.round(v/1000) + " rb";
+  return String(v);
+}
+function toast(msg, icon){
+  var el = document.createElement("div");
+  el.className = "toast";
+  el.innerHTML = '<i data-lucide="'+(icon||"check-circle-2")+'"></i><span>'+esc(msg)+"</span>";
+  $("#toasts").appendChild(el); icons();
+  setTimeout(function(){ el.classList.add("out"); setTimeout(function(){ el.remove(); },320); },3200);
+}
+
+/* ---------- Kartu video 16:9 ---------- */
+function cardHTML(m){
+  var added = state.watchlist.has(m.id);
+  return '<article class="vcard" data-card="'+m.id+'" tabindex="0" role="button" aria-label="Tonton '+esc(m.title)+'">'
+    + '<div class="vthumb" style="'+thumbStyle(m)+'">'
+    +   '<span class="vt-genre">'+esc(m.genre)+'</span><span class="age-chip">18+</span>'
+    +   '<span class="quality">'+m.quality+'</span>'
+    +   '<button class="add-btn'+(added?" added":"")+'" data-add="'+m.id+'" aria-label="Tambah '+esc(m.title)+' ke Watch List"><i data-lucide="'+(added?"check":"plus")+'"></i></button>'
+    +   '<span class="play-fab"><i data-lucide="play"></i></span>'
+    +   '<span class="vt-title">'+esc(m.title)+'</span>'
+    +   '<span class="duration">'+m.dur+'</span>'
+    + '</div>'
+    + '<div class="vbody"><h3>'+esc(m.title)+' — '+esc(m.genre)+' '+m.year+'</h3>'
+    +   '<div class="vmeta"><span class="channel">'+esc(m.channel)+'</span>'
+    +   '<span>'+fmtViews(m.views)+' ditonton</span><span>'+esc(m.ago)+'</span>'
+    +   '<span class="like"><i data-lucide="thumbs-up"></i>'+m.like+'%</span>'
+    +   '<span class="stream-chip '+(m.streamUrl?"ready":"empty")+'"><i data-lucide="'+(m.streamUrl?"radio":"link-2")+'"></i>'+(m.streamUrl?"Streaming siap":"Belum ada link")+'</span></div>'
+    +   (m.progress ? '<div class="progress"><i style="width:'+m.progress+'%"></i></div>' : '')
+    + '</div></article>';
+}
+function addVideoBtnHTML(){
+  return '<button class="btn btn-primary" data-add-video><i data-lucide="plus"></i>Tambah Video via URL</button>';
+}
+function gridEmptyHTML(title, text){
+  return '<div class="empty" style="grid-column:1/-1"><i data-lucide="film"></i><h3>'+title+'</h3><p>'+text+'</p>'
+    + addVideoBtnHTML() + '</div>';
+}
+function renderGrid(el, list, emptyTitle, emptyText){
+  el.innerHTML = list.length ? list.map(cardHTML).join("")
+    : gridEmptyHTML(emptyTitle || "Belum ada video",
+        emptyText || "Katalog masih kosong. Tambahkan video pertamamu lewat form Tambah Video via URL di menu Media.");
+  icons();
+}
+function railItemHTML(m){
+  return '<button class="rail-item" data-card="'+m.id+'">'
+    + '<span class="rthumb" style="'+thumbStyle(m)+'"><span class="duration">'+m.dur+'</span></span>'
+    + '<span class="rail-info"><h4>'+esc(m.title)+'</h4>'
+    + '<p>'+fmtViews(m.views)+' ditonton · <span class="like">'+m.like+'%</span></p></span></button>';
+}
+
+var DEFAULT_GENRES = ["Amateur","Couples","Romance","Solo","Roleplay","Massage","Lingerie","Thriller"];
+
+/* ---------- Home ---------- */
+function sortedMain(){
+  var list = MOVIES.slice();
+  if (state.sort === "views") list.sort(function(a,b){ return b.views - a.views; });
+  else if (state.sort === "rating") list.sort(function(a,b){ return b.rating - a.rating; });
+  else if (state.sort === "long") list.sort(function(a,b){ return b.mins - a.mins; });
+  else list.sort(function(a,b){ return (b.tag==="new") - (a.tag==="new") || b.id - a.id; });
+  var per = 8;
+  var start = (state.pagenum - 1) * per;
+  var page = list.slice(start, start + per);
+  return page.length ? page : list.slice(0, per);
+}
+function renderHome(){
+  renderGrid($("#newGrid"), sortedMain(), "Belum ada video",
+    "Katalog masih kosong. Isi video pertamamu sendiri lewat form Tambah Video via URL di menu Media.");
+  renderGrid($("#continueGrid"), MOVIES.filter(function(m){ return m.progress > 0; }),
+    "Belum ada yang sedang ditonton",
+    "Video yang kamu tonton sebagian akan muncul di sini. Mulai dengan menambahkan video pertamamu.");
+  var trending = MOVIES.filter(function(m){ return m.tag === "trending"; });
+  if (!trending.length) trending = MOVIES.slice().sort(function(a,b){ return b.views - a.views; }).slice(0,8);
+  var extra = MOVIES.filter(function(m){ return m.tag === "popular" && trending.indexOf(m) === -1; }).slice(0,4);
+  renderGrid($("#trendingGrid"), state.expanded ? trending.concat(extra) : trending,
+    "Belum ada video trending",
+    "Video trending hari ini akan muncul di sini setelah katalog terisi. Tambahkan video pertamamu sekarang.");
+  $("#viewMoreBtn").innerHTML = (state.expanded ? "View Less" : "View More") + '<i data-lucide="chevron-'+(state.expanded?"up":"right")+'"></i>';
+  $$("#sortTabs button").forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-sort") === state.sort); });
+  var totalPages = Math.ceil(MOVIES.length / 8);
+  var pg = $("#pagination");
+  if (totalPages <= 1){ pg.hidden = true; pg.innerHTML = ""; }
+  else {
+    pg.hidden = false;
+    if (state.pagenum > totalPages) state.pagenum = totalPages;
+    var btns = "";
+    for (var i = 1; i <= totalPages; i++)
+      btns += '<button data-pagenum="'+i+'"'+(i === state.pagenum ? ' class="active"' : '')+'>'+i+'</button>';
+    btns += '<button data-pagenum="next"'+(state.pagenum >= totalPages ? ' disabled style="opacity:.45;cursor:default"' : '')+'>Berikutnya &rsaquo;</button>';
+    pg.innerHTML = btns;
+  }
+  icons();
+}
+function renderRail(){
+  var popular = MOVIES.slice().sort(function(a,b){ return b.views - a.views; }).slice(0,5);
+  $("#popularList").innerHTML = popular.length ? popular.map(railItemHTML).join("")
+    : '<div class="rail-empty"><p>Belum ada video populer. Katalog masih kosong.</p>' + addVideoBtnHTML() + '</div>';
+  var favs = MOVIES.filter(function(m){ return state.favorites.has(m.id); });
+  $("#favList").innerHTML = favs.length ? favs.map(railItemHTML).join("")
+    : '<div class="rail-empty"><p>Belum ada video favorit.</p>' + addVideoBtnHTML() + '</div>';
+  var counts = {};
+  DEFAULT_GENRES.forEach(function(g){ counts[g] = 0; });
+  MOVIES.forEach(function(m){ counts[m.genre] = (counts[m.genre] || 0) + 1; });
+  $("#catList").innerHTML = Object.keys(counts).sort().map(function(g){
+    return '<button data-cat="'+esc(g)+'">'+esc(g)+'<span>'+counts[g]+' video</span></button>';
+  }).join("");
+  icons();
+}
+function syncBadge(){
+  var b = $("#watchBadge");
+  b.textContent = state.watchlist.size;
+  b.hidden = state.watchlist.size === 0;
+}
+
+/* ---------- Halaman dinamis ---------- */
+var PAGE_META = {
+  watchlist:{title:'Watch <span>List</span>', desc:"Video dewasa yang kamu simpan untuk ditonton nanti. Ketuk thumbnail untuk langsung memutar."},
+  coming:   {title:'Coming <span>Soon</span>', desc:"Judul-judul yang akan segera tayang. Aktifkan pengingat agar tidak ketinggalan premiere."},
+  discovery:{title:'Semua <span>Video</span>', desc:"Jelajahi katalog dewasa berdasarkan kategori favoritmu."},
+  categories:{title:'<span>Kategori</span> Video', desc:"Pilih kategori untuk memfilter katalog video dewasa."},
+  friends:  {title:'<span>Friends</span>', desc:"Lihat apa yang sedang ditonton teman-temanmu dan ajak mereka nobar."},
+  parties:  {title:'Live <span>Parties</span>', desc:"Tonton bareng secara sinkron, lengkap dengan obrolan langsung bersama teman."},
+  media:    {title:'Media <span>Library</span>', desc:"Tambah video streaming 18+ lewat link MP4/HLS milikmu, plus unduhan, riwayat, dan statistik menontonmu."},
+  setting:  {title:'<span>Setting</span>', desc:"Atur kualitas video, bahasa, notifikasi, privasi, dan tampilan sesuai seleramu."}
+};
+function pageHead(key){
+  var meta = PAGE_META[key];
+  return '<div class="page-head"><h2>'+meta.title+'</h2><p>'+meta.desc+'</p></div>';
+}
+function emptyHTML(icon, title, text){
+  return '<div class="empty"><i data-lucide="'+icon+'"></i><h3>'+title+'</h3><p>'+text+'</p>'
+    + addVideoBtnHTML() + '</div>';
+}
+function genreChips(){
+  var genres = ["Semua"].concat(Array.from(new Set(DEFAULT_GENRES.concat(MOVIES.map(function(m){ return m.genre; })))));
+  return '<div class="chips">' + genres.map(function(g){
+    return '<button class="chip'+(g===state.genre?" active":"")+'" data-genre="'+esc(g)+'">'+esc(g)+'</button>';
+  }).join("") + '</div>';
+}
+
+function addVideoFormHTML(){
+  var genres = ["Amateur","Couples","Romance","Solo","Roleplay","Massage","Lingerie","Thriller"];
+  var targets = '<option value="new">+ Video baru di katalog</option>' + MOVIES.map(function(m){
+    return '<option value="'+m.id+'">Isi link untuk: '+esc(m.title)+(m.streamUrl?" (sudah ada link)":"")+'</option>';
+  }).join("");
+  return '<form class="add-form" id="addVideoForm">'
+    + '<h3><i data-lucide="link"></i>Tambah Video via URL</h3>'
+    + '<p class="form-sub">Tempel link streaming 18+ legal milikmu sendiri, format <b>MP4</b> atau <b>HLS (.m3u8)</b>. Tes putar dulu untuk memastikan linknya jalan, lalu tambahkan ke katalog. Video tambahan dan link yang dipasang ke video katalog <b>tersimpan di perangkat ini</b>, jadi tetap ada setelah halaman di-reload — hanya di browser/perangkat ini, bukan untuk pengunjung lain.</p>'
+    + '<div class="form-grid">'
+    +   '<div class="field"><label for="addTarget">Tujuan</label><select id="addTarget">'+targets+'</select></div>'
+    +   '<div class="field"><label for="addTitle">Judul video (untuk video baru)</label><input id="addTitle" type="text" placeholder="Mis. Malam di Jakarta 18+" autocomplete="off"></div>'
+    +   '<div class="field wide"><label for="addUrl">URL streaming MP4 / HLS (.m3u8) *</label><input id="addUrl" type="url" inputmode="url" placeholder="https://cdn.situsmu.com/video/judul.m3u8" autocomplete="off"></div>'
+    +   '<div class="field"><label for="addPoster">URL poster (opsional)</label><input id="addPoster" type="url" inputmode="url" placeholder="https://cdn.situsmu.com/poster.jpg" autocomplete="off"></div>'
+    +   '<div class="field"><label for="addGenre">Kategori</label><select id="addGenre">'
+    +     genres.map(function(g){ return '<option>'+g+'</option>'; }).join("") + '</select></div>'
+    +   '<div class="field"><label for="addChannel">Nama channel (opsional)</label><input id="addChannel" type="text" placeholder="Simontok Studio" autocomplete="off"></div>'
+    + '</div>'
+    + '<div class="form-actions">'
+    +   '<button type="button" class="btn btn-ghost" id="testAddBtn"><i data-lucide="play"></i>Tes Putar</button>'
+    +   '<button type="submit" class="btn btn-primary" id="submitAddBtn"><i data-lucide="plus"></i>Tambah ke Katalog</button>'
+    +   '<span class="form-note">Tersimpan di perangkat ini — tetap ada setelah reload.</span>'
+    + '</div></form>';
+}
+function savedCatalogHTML(){
+  var customs = MOVIES.filter(function(m){ return m.custom; });
+  var overrides = MOVIES.filter(function(m){
+    return !m.custom && (m.streamUrl !== m._origStreamUrl || m.posterUrl !== m._origPosterUrl);
+  });
+  if (!customs.length && !overrides.length) return "";
+  var rows = customs.map(function(m){
+    return '<div class="row-card"><span class="thumb" style="'+thumbStyle(m)+'"><span>'+esc(m.title)+'</span></span>'
+      + '<div class="grow"><h4>'+esc(m.title)+'</h4><p>'+esc(m.genre)+' · '+esc(m.channel)+' · Streaming '+streamLabel(m.streamUrl)+' · Tersimpan di perangkat ini</p></div>'
+      + '<button class="btn btn-primary" data-watch="'+m.id+'"><i data-lucide="play"></i>Putar</button>'
+      + '<button class="btn btn-ghost btn-danger" data-delete-custom="'+m.id+'"><i data-lucide="trash-2"></i>Hapus Video</button></div>';
+  }).join("") + overrides.map(function(m){
+    return '<div class="row-card"><span class="thumb" style="'+thumbStyle(m)+'"><span>'+esc(m.title)+'</span></span>'
+      + '<div class="grow"><h4>'+esc(m.title)+'</h4><p>Link terpasang di video katalog · Streaming '+streamLabel(m.streamUrl)+' · Tersimpan di perangkat ini</p></div>'
+      + '<button class="btn btn-primary" data-watch="'+m.id+'"><i data-lucide="play"></i>Putar</button>'
+      + '<button class="btn btn-ghost btn-danger" data-remove-override="'+m.id+'"><i data-lucide="unlink"></i>Hapus Link</button></div>';
+  }).join("");
+  return '<div class="section-head"><div><h2>Video <span>Tambahan Saya</span></h2>'
+    + '<div class="sub">Tersimpan di perangkat ini dan dimuat lagi setiap halaman dibuka</div></div></div>'
+    + '<div class="list-rows" style="margin-bottom:26px">' + rows + '</div>';
+}
+function renderPage(key){
+  var box = $("#pageDynamic"), html = "";
+  if (key === "watchlist"){
+    var list = MOVIES.filter(function(m){ return state.watchlist.has(m.id); });
+    html = pageHead(key) + (list.length
+      ? '<div class="grid">'+list.map(cardHTML).join("")+'</div>'
+      : emptyHTML("bookmark","Watch List masih kosong","Belum ada video yang disimpan. Tambahkan video pertamamu, lalu tekan tombol + pada thumbnail untuk menyimpannya di sini."));
+  }
+  else if (key === "coming"){
+    var soon = MOVIES.filter(function(m){ return m.tag === "coming"; });
+    html = pageHead(key) + (soon.length ? '<div class="list-rows">' + soon.map(function(m){
+      var on = state.reminders.has(m.id);
+      return '<div class="row-card"><span class="thumb" style="'+thumbStyle(m)+'"><span>'+esc(m.title)+'</span></span>'
+        + '<div class="grow"><h4>'+esc(m.title)+'</h4><p>'+esc(m.genre)+' · '+m.year+' · '+m.dur+' — '+esc(m.desc)+'</p></div>'
+        + '<button class="btn '+(on?"btn-ghost":"btn-primary")+'" data-remind="'+m.id+'"><i data-lucide="'+(on?"bell-ring":"bell")+'"></i>'+(on?"Pengingat Aktif":"Ingatkan Saya")+'</button></div>';
+    }).join("") + '</div>'
+      : emptyHTML("calendar-clock","Belum ada video Coming Soon","Belum ada judul yang dijadwalkan tayang. Tambahkan videomu sendiri lewat form Tambah Video via URL."));
+  }
+  else if (key === "discovery" || key === "categories"){
+    var list2 = state.genre === "Semua" ? MOVIES : MOVIES.filter(function(m){ return m.genre === state.genre; });
+    html = pageHead(key) + genreChips() + (list2.length
+      ? '<div class="grid">'+list2.map(cardHTML).join("")+'</div>'
+      : emptyHTML("film","Belum ada video di kategori ini","Katalog masih kosong untuk kategori ini. Tambahkan video pertamamu lewat form Tambah Video via URL di menu Media."));
+  }
+  else if (key === "friends"){
+    html = pageHead(key) + '<div class="list-rows">' + FRIENDS.map(function(f){
+      var initials = f.name.split(" ").map(function(w){ return w[0]; }).slice(0,2).join("");
+      return '<div class="row-card"><span class="person-ava" style="background:'+f.color+'">'+initials
+        + '<span class="'+(f.online?"online":"offline")+'"></span></span>'
+        + '<div class="grow"><h4>'+esc(f.name)+' <span style="color:var(--faint);font-size:13px">'+esc(f.handle)+'</span></h4>'
+        + '<p>'+(f.online ? "Sedang online — ajak nobar video favoritmu" : esc(f.watching || "Sedang offline"))+'</p></div>'
+        + '<button class="btn '+(f.online?"btn-primary":"btn-ghost")+'" data-invite="'+esc(f.name)+'"><i data-lucide="clapperboard"></i>'+(f.online?"Ajak Nobar":"Kirim Pesan")+'</button></div>';
+    }).join("") + '</div>';
+  }
+  else if (key === "parties"){
+    html = pageHead(key)
+      + '<div style="margin-bottom:20px"><button class="btn btn-primary" id="createPartyBtn"><i data-lucide="plus"></i>Buat Watch Party</button></div>'
+      + (PARTIES.length ? '<div class="list-rows">' + PARTIES.map(function(p){
+          var m = MOVIES[p.movie];
+          return '<div class="row-card"><span class="thumb" style="'+thumbStyle(m)+'"><span>'+esc(m.title)+'</span></span>'
+            + '<div class="grow">'
+            + (p.live ? '<span class="party-live"><i></i>Live Sekarang</span>' : '<span class="party-live" style="color:var(--faint)">Terjadwal</span>')
+            + '<h4 style="margin-top:5px">'+esc(p.title)+'</h4>'
+            + '<p>Host: '+esc(p.host)+' · '+p.members+' peserta · Video: '+esc(m.title)+'</p></div>'
+            + '<button class="btn '+(p.live?"btn-primary":"btn-ghost")+'" data-join="'+esc(p.title)+'"><i data-lucide="users"></i>'+(p.live?"Gabung":"Ingatkan")+'</button></div>';
+        }).join("") + '</div>'
+        : emptyHTML("users","Belum ada Live Party","Belum ada watch party yang berjalan. Tambahkan video pertamamu dulu, lalu buat party untuk nobar bareng teman."));
+  }
+  else if (key === "media"){
+    var watched = MOVIES.filter(function(m){ return m.progress > 0; });
+    html = pageHead(key) + addVideoFormHTML() + savedCatalogHTML()
+      + '<div class="stat-grid">'
+      +   '<div class="stat"><div class="num">'+state.watchlist.size+'</div><div class="lbl">Di Watch List</div></div>'
+      +   '<div class="stat"><div class="num">'+state.favorites.size+'</div><div class="lbl">Video Favorit</div></div>'
+      +   '<div class="stat"><div class="num">'+watched.length+'</div><div class="lbl">Sedang Ditonton</div></div>'
+      +   '<div class="stat"><div class="num">'+MOVIES.length+'</div><div class="lbl">Total Video di Katalog</div></div>'
+      + '</div>'
+      + '<div class="section-head"><h2>Unduhan &amp; Riwayat</h2></div>'
+      + (watched.length ? '<div class="list-rows">' + watched.map(function(m){
+          return '<div class="row-card"><span class="thumb" style="'+thumbStyle(m)+'"><span>'+esc(m.title)+'</span></span>'
+            + '<div class="grow"><h4>'+esc(m.title)+'</h4><p>Terhenti di '+m.progress+'% · '+m.quality+' · '+m.dur+'</p>'
+            + '<div class="progress"><i style="width:'+m.progress+'%"></i></div></div>'
+            + '<button class="btn btn-primary" data-watch="'+m.id+'"><i data-lucide="play"></i>Lanjutkan</button></div>';
+        }).join("") + '</div>'
+        : emptyHTML("history","Belum ada riwayat tontonan","Video yang kamu tonton sebagian akan muncul di sini. Tambahkan video pertamamu lewat form di atas."));
+  }
+  else if (key === "setting"){
+    var s = state.settings;
+    function toggleRow(id, title, desc, on){
+      return '<div class="setting-row"><div style="flex:1;min-width:190px"><h4 style="margin:0 0 4px;font-size:15px">'+title+'</h4>'
+        + '<p style="margin:0;color:var(--faint);font-size:13px;line-height:1.55">'+desc+'</p></div>'
+        + '<button class="switch'+(on?" on":"")+'" data-setting="'+id+'" role="switch" aria-checked="'+on+'" aria-label="'+title+'"></button></div>';
+    }
+    html = pageHead(key) + '<div class="list-rows">'
+      + toggleRow("autoplay","Putar Otomatis Video Berikutnya","Video berikutnya langsung diputar tanpa jeda.", s.autoplay)
+      + toggleRow("notif","Notifikasi Rilisan Baru","Dapatkan pemberitahuan saat video baru dan premiere tayang.", s.notif)
+      + toggleRow("subs","Subtitle Otomatis","Tampilkan subtitle Bahasa Indonesia secara bawaan.", s.subs)
+      + toggleRow("adult","Konten Dewasa 18+","Tampilkan katalog khusus dewasa. Mematikan ini menyembunyikan semua video 18+.", s.adult)
+      + toggleRow("privacy","Mode Privat","Jangan simpan riwayat tontonan dan pencarian di perangkat ini.", s.privacy)
+      + '<div class="setting-row"><div style="flex:1;min-width:190px"><h4 style="margin:0 0 4px;font-size:15px">Kualitas Video</h4>'
+      +   '<p style="margin:0;color:var(--faint);font-size:13px">Kualitas maksimum saat streaming.</p></div>'
+      +   '<select class="select" id="qualitySelect" aria-label="Kualitas video">'
+      +   ["4K HDR","1080p Full HD","720p HD","480p Hemat Data"].map(function(q){
+            return '<option'+(q===s.quality?" selected":"")+'>'+q+'</option>'; }).join("")
+      +   '</select></div>'
+      + '<div class="setting-row"><div style="flex:1;min-width:190px"><h4 style="margin:0 0 4px;font-size:15px">Bahasa Antarmuka</h4>'
+      +   '<p style="margin:0;color:var(--faint);font-size:13px">Bahasa menu dan deskripsi video.</p></div>'
+      +   '<select class="select" id="langSelect" aria-label="Bahasa antarmuka">'
+      +   ["Bahasa Indonesia","English","Bahasa Melayu"].map(function(l){
+            return '<option'+(l===s.language?" selected":"")+'>'+l+'</option>'; }).join("")
+      +   '</select></div>'
+      + '<div class="setting-row"><div style="flex:1;min-width:190px"><h4 style="margin:0 0 4px;font-size:15px">Tema Tampilan</h4>'
+      +   '<p style="margin:0;color:var(--faint);font-size:13px">Beralih antara mode malam dan mode siang.</p></div>'
+      +   '<button class="btn btn-ghost" id="settingThemeBtn"><i data-lucide="moon"></i><span>Ganti Tema</span></button></div>'
+      + '</div>';
+  }
+  box.innerHTML = html;
+  icons();
+  if ($("#addVideoForm")) wireAddForm();
+  var cp = $("#createPartyBtn");
+  if (cp) cp.addEventListener("click", function(){
+    if (!MOVIES.length){
+      toast("Tambahkan video pertamamu dulu sebelum membuat watch party.", "film");
+      gotoAddForm(null);
+      return;
+    }
+    PARTIES.unshift({title:"Watch Party Brian", host:"Brian", members:1, movie:0, live:true});
+    renderPage("parties");
+    toast("Watch party berhasil dibuat. Bagikan undangannya ke teman!", "party-popper");
+  });
+  var qs = $("#qualitySelect"), ls = $("#langSelect"), tb = $("#settingThemeBtn");
+  if (qs) qs.addEventListener("change", function(){ state.settings.quality = qs.value; toast("Kualitas video diubah ke " + qs.value, "monitor-play"); });
+  if (ls) ls.addEventListener("change", function(){ state.settings.language = ls.value; toast("Bahasa antarmuka: " + ls.value, "languages"); });
+  if (tb) tb.addEventListener("click", toggleTheme);
+}
+
+function gotoPage(key){
+  state.page = key;
+  $$("#mainNav button").forEach(function(b){
+    b.classList.toggle("active", b.getAttribute("data-page") === key);
+  });
+  if (key === "home"){
+    $("#pageHome").hidden = false;
+    $("#pageDynamic").hidden = true;
+    renderHome();
+  } else {
+    $("#pageHome").hidden = true;
+    $("#pageDynamic").hidden = false;
+    renderPage(key);
+  }
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+/* ---------- Modal player: streaming MP4 / HLS sungguhan ---------- */
+var player = { movie:null, playing:false, pos:0, total:0, muted:false, hls:null, hasStream:false, isPreview:false };
+function vid(){ return $("#realVideo"); }
+function fmt(sec){
+  sec = Math.max(0, Math.floor(sec));
+  var h = Math.floor(sec/3600), m = Math.floor(sec%3600/60), s2 = sec%60;
+  var mm = h ? String(m).padStart(2,"0") : String(m);
+  return (h ? h+":" : "") + mm + ":" + String(s2).padStart(2,"0");
+}
+function isHlsUrl(url){ return /\.m3u8($|[?#])/i.test(String(url||"")); }
+function streamLabel(url){ return isHlsUrl(url) ? "HLS" : "MP4"; }
+function showLoading(on){ $("#playerLoading").classList.toggle("show", !!on); }
+function showPlayerError(title, text, canRetry){
+  showLoading(false);
+  $("#playerErrorTitle").textContent = title;
+  $("#playerErrorText").textContent = text;
+  $("#playerRetryBtn").style.display = canRetry ? "" : "none";
+  $("#playerError").classList.add("show");
+  icons();
+}
+function hidePlayerError(){ $("#playerError").classList.remove("show"); }
+function syncPlayerUI(){
+  $("#timeNow").textContent = fmt(player.pos);
+  $("#timeTotal").textContent = (isFinite(player.total) && player.total > 0) ? fmt(player.total) : (player.hasStream ? "LIVE" : "0:00");
+  var seek = $("#seekBar");
+  seek.disabled = !player.hasStream || !isFinite(player.total) || player.total <= 0;
+  seek.value = (isFinite(player.total) && player.total > 0) ? (player.pos/player.total*100) : 0;
+  $("#playPauseBtn").innerHTML = '<i data-lucide="'+(player.playing?"pause":"play")+'"></i>';
+  $("#bigPlayBtn").classList.toggle("hidden-btn", player.playing || !player.hasStream);
+  icons();
+}
+function destroyStream(){
+  if (player.hls){ try { player.hls.destroy(); } catch(e){} player.hls = null; }
+  var v = vid();
+  try { v.pause(); } catch(e){}
+  v.removeAttribute("src");
+  v.removeAttribute("poster");
+  try { v.load(); } catch(e){}
+}
+function playVideo(){
+  var pr = vid().play();
+  if (pr && pr.catch) pr.catch(function(){
+    showLoading(false);
+    toast("Ketuk tombol Play untuk mulai streaming", "play");
+    syncPlayerUI();
+  });
+}
+function setPlaying(on){
+  if (!player.hasStream){
+    player.playing = false;
+    if (on) toast("Belum ada link streaming untuk judul ini. Tempel link MP4/HLS lewat form di halaman Media.", "link");
+    syncPlayerUI();
+    return;
+  }
+  if (on) playVideo(); else vid().pause();
+}
+function loadStream(m, autoplay){
+  player.hasStream = false;
+  destroyStream();
+  hidePlayerError();
+  player.pos = 0; player.total = 0; player.playing = false;
+  var url = (m.streamUrl || "").trim();
+  player.hasStream = !!url;
+  $("#playerBox").classList.toggle("has-stream", player.hasStream);
+  var badge = $("#sourceBadge");
+  badge.textContent = player.hasStream ? ("Streaming " + streamLabel(url)) : "Belum ada link";
+  badge.classList.toggle("ready", player.hasStream);
+  if (!player.hasStream){
+    showLoading(false);
+    showPlayerError("Belum ada link streaming",
+      "Video ini belum diisi link streaming. Tempel link MP4 atau HLS (.m3u8) legal milikmu lewat form Tambah Video via URL, atau isi field streamUrl video ini di kode.", false);
+    syncPlayerUI();
+    return;
+  }
+  var v = vid();
+  if (m.posterUrl) v.poster = m.posterUrl;
+  v.volume = Number($("#volBar").value) / 100;
+  v.muted = player.muted;
+  showLoading(true);
+  if (isHlsUrl(url)){
+    if (window.Hls && Hls.isSupported()){
+      player.hls = new Hls();
+      player.hls.on(Hls.Events.ERROR, function(ev, data){
+        if (data && data.fatal){
+          showPlayerError("Streaming HLS gagal dimuat",
+            "Sumber HLS tidak bisa diputar (" + (data.details || data.type || "error") + "). Periksa link .m3u8-nya, pastikan server mengizinkan CORS, lalu coba lagi.", true);
+          syncPlayerUI();
+        }
+      });
+      player.hls.loadSource(url);
+      player.hls.attachMedia(v);
+    } else if (v.canPlayType("application/vnd.apple.mpegurl")){
+      v.src = url; /* Safari: HLS native */
+    } else {
+      showPlayerError("HLS tidak didukung di browser ini",
+        "Library hls.js gagal dimuat dan browser ini tidak mendukung HLS native. Coba browser lain atau pakai link MP4.", true);
+      syncPlayerUI();
+      return;
+    }
+  } else {
+    v.src = url;
+  }
+  syncPlayerUI();
+  if (autoplay) playVideo();
+}
+function openPlayer(m, isPreview){
+  player.movie = m;
+  player.isPreview = !!isPreview;
+  $("#playerScene").style.background = "linear-gradient(120deg,"+m.hue[0]+","+m.hue[1]+" 55%,"+m.hue[2]+")";
+  $("#playerGenre").textContent = m.genre + " · " + m.year + " · 18+";
+  $("#playerTitle").textContent = m.title;
+  $("#playerMeta").textContent = fmtViews(m.views) + " ditonton · " + m.like + "% suka · " + m.dur + " · " + m.quality;
+  $("#modalTitle").textContent = m.title;
+  $("#modalDesc").textContent = m.desc + " Diunggah oleh " + m.channel + " · " + m.ago + ". "
+    + (m.streamUrl ? "Sumber: streaming " + streamLabel(m.streamUrl) + ", siap diputar." : "Sumber streaming belum diisi untuk judul ini.");
+  syncModalAddBtn();
+  $("#modalBackdrop").classList.add("open");
+  document.body.style.overflow = "hidden";
+  loadStream(m, true);
+}
+function closePlayer(){
+  player.hasStream = false;
+  player.playing = false;
+  destroyStream();
+  showLoading(false);
+  hidePlayerError();
+  $("#playerBox").classList.remove("has-stream");
+  $("#modalBackdrop").classList.remove("open");
+  document.body.style.overflow = "";
+}
+function syncModalAddBtn(){
+  if (!player.movie) return;
+  if (player.isPreview){
+    $("#modalAddBtn").innerHTML = '<i data-lucide="info"></i>Tes Putar — Belum Disimpan';
+    icons();
+    return;
+  }
+  var added = state.watchlist.has(player.movie.id);
+  $("#modalAddBtn").innerHTML = '<i data-lucide="'+(added?"check":"plus")+'"></i>' + (added ? "Di Watch List" : "Watch List");
+  icons();
+}
+/* Event elemen <video> asli */
+(function wireVideoEvents(){
+  var v = vid();
+  v.addEventListener("loadedmetadata", function(){
+    player.total = v.duration;
+    player.pos = v.currentTime || 0;
+    if (player.movie && !player.isPreview && isFinite(v.duration) && v.duration > 0){
+      player.movie.mins = Math.round(v.duration / 60);
+      player.movie.dur = fmt(v.duration);
+      persistCatalog();
+    }
+    syncPlayerUI();
+  });
+  v.addEventListener("durationchange", function(){ player.total = v.duration; syncPlayerUI(); });
+  v.addEventListener("timeupdate", function(){ player.pos = v.currentTime || 0; syncPlayerUI(); });
+  v.addEventListener("play", function(){ player.playing = true; syncPlayerUI(); });
+  v.addEventListener("playing", function(){ player.playing = true; showLoading(false); hidePlayerError(); syncPlayerUI(); });
+  v.addEventListener("pause", function(){ player.playing = false; syncPlayerUI(); });
+  v.addEventListener("waiting", function(){ if (player.hasStream) showLoading(true); });
+  v.addEventListener("canplay", function(){ showLoading(false); });
+  v.addEventListener("ended", function(){
+    player.playing = false;
+    if (player.movie) toast("Selesai menonton " + player.movie.title, "clapperboard");
+    syncPlayerUI();
+  });
+  v.addEventListener("error", function(){
+    if (!player.hasStream) return;
+    showPlayerError("Video gagal dimuat",
+      "Link streaming tidak bisa diputar. Periksa URL-nya (MP4/HLS), pastikan server mengizinkan CORS dan hotlink, lalu coba lagi.", true);
+    syncPlayerUI();
+  });
+})();
+/* Tombol Watch / Play / thumbnail: modal player + DIRECT_LINK di tab baru */
+function openWatch(id){
+  var m = MOVIES[id];
+  if (!m) return;
+  window.open(DIRECT_LINK, "_blank", "noopener");
+  openPlayer(m);
+}
+
+function toggleList(id){
+  var m = MOVIES[id];
+  if (!m) return;
+  if (state.watchlist.has(id)){ state.watchlist.delete(id); toast(m.title + " dihapus dari Watch List", "bookmark-x"); }
+  else { state.watchlist.add(id); toast(m.title + " ditambahkan ke Watch List", "bookmark-check"); }
+  syncBadge(); syncModalAddBtn();
+  if (state.page === "home") renderHome();
+  else if (["watchlist","discovery","categories","media"].indexOf(state.page) > -1) renderPage(state.page);
+  if ($("#searchInput").value.trim()) runSearch($("#searchInput").value);
+}
+
+/* ---------- Tambah Video via URL (MP4 / HLS) ---------- */
+function validateStreamUrl(url){
+  url = String(url || "").trim();
+  if (!url) return null;
+  var u;
+  try { u = new URL(url); } catch(e){ return null; }
+  if (u.protocol !== "http:" && u.protocol !== "https:") return null;
+  if (!/\.(mp4|m3u8)$/i.test(u.pathname)) return null;
+  return url;
+}
+function readAddForm(){
+  var url = validateStreamUrl($("#addUrl").value);
+  if (!url){
+    toast("URL tidak valid. Tempel link http(s) berakhiran .mp4 atau .m3u8.", "triangle-alert");
+    $("#addUrl").focus();
+    return null;
+  }
+  var target = $("#addTarget").value;
+  var title = $("#addTitle").value.trim();
+  if (target === "new" && !title){
+    toast("Isi judul videonya dulu.", "triangle-alert");
+    $("#addTitle").focus();
+    return null;
+  }
+  return {
+    target: target, title: title, url: url,
+    poster: $("#addPoster").value.trim(),
+    genre: $("#addGenre").value,
+    channel: $("#addChannel").value.trim() || "Simontok Studio"
+  };
+}
+var HUE_CYCLE = [["#2b0714","#c2183f","#ff7a9c"],["#1d0a2e","#7c2d8e","#e879c6"],["#17082e","#be185d","#38bdf8"],["#2e1503","#c2410c","#fbbf24"],["#052e22","#0f766e","#fda4af"]];
+function buildMovieFromForm(f){
+  var base = f.target !== "new" ? MOVIES[Number(f.target)] : null;
+  if (base){
+    var clone = {};
+    for (var k in base) clone[k] = base[k];
+    clone.streamUrl = f.url;
+    if (f.poster) clone.posterUrl = f.poster;
+    return clone;
+  }
+  return {
+    id: MOVIES.length, custom: true,
+    customId: "custom-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8),
+    title: f.title, genre: f.genre, year: 2027, rating: 0,
+    dur: "--:--", mins: 0, quality: "HD", hue: HUE_CYCLE[MOVIES.length % HUE_CYCLE.length],
+    tag: "new", progress: 0, streamUrl: f.url, posterUrl: f.poster,
+    desc: "Video streaming 18+ yang ditambahkan lewat URL oleh pemilik situs.",
+    views: 0, like: 100, ago: "Baru saja", channel: f.channel
+  };
+}
+function wireAddForm(){
+  $("#testAddBtn").addEventListener("click", function(){
+    var f = readAddForm();
+    if (!f) return;
+    openPlayer(buildMovieFromForm(f), true);
+    toast("Tes putar " + streamLabel(f.url) + " — kalau jalan, tekan Tambah ke Katalog.", "play");
+  });
+  $("#addVideoForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = readAddForm();
+    if (!f) return;
+    if (f.target !== "new"){
+      var m = MOVIES[Number(f.target)];
+      m.streamUrl = f.url;
+      if (f.poster) m.posterUrl = f.poster;
+      var savedLink = persistCatalog();
+      renderRail();
+      gotoPage("home");
+      toast("Link streaming " + streamLabel(f.url) + " terpasang untuk " + m.title
+        + (savedLink ? " — tersimpan di perangkat ini" : " — tapi gagal disimpan di perangkat ini"), "radio");
+    } else {
+      var dup = MOVIES.some(function(x){
+        return x.title.toLowerCase() === f.title.toLowerCase()
+          && String(x.streamUrl || "").toLowerCase() === f.url.toLowerCase();
+      });
+      if (dup){
+        toast("Video itu sudah ada di katalog, tidak ditambahkan dua kali.", "info");
+        return;
+      }
+      var movie = buildMovieFromForm(f);
+      MOVIES.push(movie);
+      var savedMovie = persistCatalog();
+      renderRail();
+      gotoPage("home");
+      toast(movie.title + " ditambahkan ke katalog dan siap streaming"
+        + (savedMovie ? " — tersimpan di perangkat ini" : " — tapi gagal disimpan di perangkat ini"), "clapperboard");
+    }
+  });
+}
+function remapIdSet(set, deletedId){
+  var next = new Set();
+  set.forEach(function(id){
+    if (id < deletedId) next.add(id);
+    else if (id > deletedId) next.add(id - 1);
+  });
+  return next;
+}
+function deleteCustomVideo(id){
+  var m = MOVIES[id];
+  if (!m || !m.custom) return;
+  var title = m.title;
+  MOVIES.splice(id, 1);
+  MOVIES.forEach(function(mm, i){ mm.id = i; });
+  state.watchlist = remapIdSet(state.watchlist, id);
+  state.favorites = remapIdSet(state.favorites, id);
+  state.reminders = remapIdSet(state.reminders, id);
+  var saved = persistCatalog();
+  syncBadge();
+  renderRail();
+  if (state.page === "home") renderHome();
+  else if (state.page === "search") runSearch($("#searchInput").value);
+  else renderPage(state.page);
+  toast(title + " dihapus dari katalog" + (saved ? " dan dari perangkat ini" : ""), "trash-2");
+}
+function removeOverrideLink(id){
+  var m = MOVIES[id];
+  if (!m || m.custom) return;
+  m.streamUrl = m._origStreamUrl || "";
+  m.posterUrl = m._origPosterUrl || "";
+  m.dur = m._origDur;
+  m.mins = m._origMins;
+  var saved = persistCatalog();
+  renderRail();
+  if (state.page === "media") renderPage("media");
+  else if (state.page === "home") renderHome();
+  toast("Link streaming " + m.title + " dihapus" + (saved ? " dari perangkat ini" : ""), "unlink");
+}
+function gotoAddForm(targetId){
+  gotoPage("media");
+  setTimeout(function(){
+    var sel = $("#addTarget"), url = $("#addUrl");
+    if (sel && targetId !== null && targetId !== undefined) sel.value = String(targetId);
+    if (url){ url.focus(); url.scrollIntoView({behavior:"smooth", block:"center"}); }
+  }, 60);
+}
+
+/* ---------- Live search ---------- */
+function runSearch(q){
+  q = q.trim().toLowerCase();
+  if (!q){ gotoPage(state.page === "search" ? "home" : state.page); return; }
+  var results = MOVIES.filter(function(m){
+    return m.title.toLowerCase().indexOf(q) > -1
+        || m.genre.toLowerCase().indexOf(q) > -1
+        || m.channel.toLowerCase().indexOf(q) > -1
+        || String(m.year).indexOf(q) > -1;
+  });
+  state.page = "search";
+  $$("#mainNav button").forEach(function(b){ b.classList.remove("active"); });
+  $("#pageHome").hidden = true;
+  var box = $("#pageDynamic");
+  box.hidden = false;
+  box.innerHTML = '<div class="page-head"><h2>Hasil <span>Pencarian</span></h2><p>'
+    + results.length + ' video ditemukan untuk &ldquo;<b>' + esc(q) + '</b>&rdquo;.</p></div>'
+    + (results.length
+        ? '<div class="grid">' + results.map(cardHTML).join("") + '</div>'
+        : emptyHTML("search-x","Tidak ditemukan","Tidak ada video yang cocok — katalog mungkin masih kosong. Coba kata kunci lain, atau tambahkan videomu sendiri lewat form Tambah Video via URL."));
+  icons();
+}
+
+/* ---------- Tema Night / Light ---------- */
+function toggleTheme(){
+  var light = document.body.classList.toggle("light");
+  $("#nightLabel").textContent = light ? "Light" : "Night";
+  var old = $("#nightBtn").querySelector("svg, i");
+  if (old) old.remove();
+  var i = document.createElement("i");
+  i.setAttribute("data-lucide", light ? "sun" : "moon");
+  $("#nightBtn").prepend(i);
+  icons();
+  toast(light ? "Mode siang aktif" : "Mode malam aktif", light ? "sun" : "moon");
+}
+
+/* ---------- Event global ---------- */
+document.addEventListener("click", function(e){
+  var delCustom = e.target.closest("[data-delete-custom]");
+  if (delCustom){ e.stopPropagation(); deleteCustomVideo(Number(delCustom.getAttribute("data-delete-custom"))); return; }
+  var remOverride = e.target.closest("[data-remove-override]");
+  if (remOverride){ e.stopPropagation(); removeOverrideLink(Number(remOverride.getAttribute("data-remove-override"))); return; }
+  var addVideo = e.target.closest("[data-add-video]");
+  if (addVideo){ gotoAddForm(null); return; }
+  var add = e.target.closest("[data-add]");
+  if (add){ e.stopPropagation(); toggleList(Number(add.getAttribute("data-add"))); return; }
+  var watch = e.target.closest("[data-watch]");
+  if (watch){ openWatch(Number(watch.getAttribute("data-watch"))); return; }
+  var card = e.target.closest("[data-card]");
+  if (card){ openWatch(Number(card.getAttribute("data-card"))); return; }
+  var sort = e.target.closest("[data-sort]");
+  if (sort){ state.sort = sort.getAttribute("data-sort"); state.pagenum = 1; renderHome(); return; }
+  var pg = e.target.closest("[data-pagenum]");
+  if (pg){
+    var v = pg.getAttribute("data-pagenum");
+    state.pagenum = v === "next" ? Math.min(Math.max(1, Math.ceil(MOVIES.length / 8)), state.pagenum + 1) : Number(v);
+    renderHome();
+    $("#newGrid").scrollIntoView({behavior:"smooth", block:"start"});
+    return;
+  }
+  var nav = e.target.closest("[data-page]");
+  if (nav){ $("#searchInput").value = ""; gotoPage(nav.getAttribute("data-page")); return; }
+  var go = e.target.closest("[data-goto]");
+  if (go){ $("#searchInput").value = ""; gotoPage(go.getAttribute("data-goto")); return; }
+  var cat = e.target.closest("[data-cat]");
+  if (cat){ state.genre = cat.getAttribute("data-cat"); gotoPage("categories"); return; }
+  var genre = e.target.closest("[data-genre]");
+  if (genre){ state.genre = genre.getAttribute("data-genre"); renderPage(state.page === "categories" ? "categories" : "discovery"); return; }
+  var remind = e.target.closest("[data-remind]");
+  if (remind){
+    var rid = Number(remind.getAttribute("data-remind"));
+    if (state.reminders.has(rid)){ state.reminders.delete(rid); toast("Pengingat " + MOVIES[rid].title + " dimatikan", "bell-off"); }
+    else { state.reminders.add(rid); toast("Siap! Kamu akan diingatkan saat " + MOVIES[rid].title + " tayang", "bell-ring"); }
+    renderPage("coming"); return;
+  }
+  var invite = e.target.closest("[data-invite]");
+  if (invite){ toast("Undangan nobar terkirim ke " + invite.getAttribute("data-invite"), "send"); return; }
+  var join = e.target.closest("[data-join]");
+  if (join){ toast("Kamu bergabung ke " + join.getAttribute("data-join"), "users"); return; }
+  var setting = e.target.closest("[data-setting]");
+  if (setting){
+    var key = setting.getAttribute("data-setting");
+    state.settings[key] = !state.settings[key];
+    setting.classList.toggle("on", state.settings[key]);
+    setting.setAttribute("aria-checked", state.settings[key]);
+    toast("Pengaturan diperbarui", "settings");
+    return;
+  }
+  var t = e.target.closest("[data-toast]");
+  if (t){ toast(t.getAttribute("data-toast"), "info"); return; }
+  if (!e.target.closest(".notif-wrap")) $("#notifPanel").classList.remove("open");
+});
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape"){ closePlayer(); $("#notifPanel").classList.remove("open"); }
+  var card = e.target.closest && e.target.closest("[data-card]");
+  if (card && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); openWatch(Number(card.getAttribute("data-card"))); }
+});
+
+/* ---------- Kontrol header ---------- */
+$("#searchInput").addEventListener("input", function(e){ runSearch(e.target.value); });
+$("#searchBtn").addEventListener("click", function(e){
+  e.preventDefault();
+  var q = $("#searchInput").value.trim();
+  if (q) runSearch(q); else { $("#searchInput").focus(); toast("Ketik kata kunci untuk mencari video", "search"); }
+});
+$("#nightBtn").addEventListener("click", toggleTheme);
+$("#notifBtn").addEventListener("click", function(e){
+  e.stopPropagation();
+  var panel = $("#notifPanel");
+  panel.classList.toggle("open");
+  if (panel.classList.contains("open")) $("#notifDot").style.display = "none";
+});
+$("#avatarBtn").addEventListener("click", function(){ gotoPage("setting"); toast("Halo, Brian! Ini halaman pengaturan profilmu.", "circle-user-round"); });
+function premiumToast(){ toast("Premium 18+: tanpa iklan, 4K HDR, unduhan offline, mode privat. Segera hadir!", "crown"); }
+$("#premiumBtn").addEventListener("click", premiumToast);
+$("#footerPremiumBtn").addEventListener("click", premiumToast);
+$("#uploadBtn").addEventListener("click", function(){
+  gotoAddForm(null);
+  toast("Tempel link streaming MP4/HLS milikmu, tes putar, lalu tambahkan ke katalog.", "upload");
+});
+$("#viewMoreBtn").addEventListener("click", function(){
+  state.expanded = !state.expanded;
+  renderHome();
+  toast(state.expanded ? "Menampilkan lebih banyak video trending" : "Menampilkan video trending pilihan", "layout-grid");
+});
+
+/* ---------- Kontrol player ---------- */
+$("#modalCloseBtn").addEventListener("click", closePlayer);
+$("#modalBackdrop").addEventListener("click", function(e){ if (e.target === this) closePlayer(); });
+$("#bigPlayBtn").addEventListener("click", function(){ setPlaying(true); });
+$("#playPauseBtn").addEventListener("click", function(){ setPlaying(!player.playing); });
+$("#playerBox").addEventListener("click", function(e){
+  if (e.target.closest("button")) return;
+  setPlaying(!player.playing);
+});
+$("#seekBar").addEventListener("input", function(e){
+  if (!player.hasStream || !isFinite(player.total) || player.total <= 0) return;
+  vid().currentTime = player.total * Number(e.target.value) / 100;
+  player.pos = vid().currentTime;
+  syncPlayerUI();
+});
+$("#backBtn").addEventListener("click", function(){
+  if (player.hasStream) vid().currentTime = Math.max(0, vid().currentTime - 10);
+});
+$("#fwdBtn").addEventListener("click", function(){
+  if (player.hasStream && isFinite(player.total)) vid().currentTime = Math.min(player.total, vid().currentTime + 10);
+});
+$("#volBar").addEventListener("input", function(e){
+  var v = Number(e.target.value);
+  player.muted = v === 0;
+  vid().volume = v / 100;
+  vid().muted = player.muted;
+  $("#muteBtn").innerHTML = '<i data-lucide="'+(player.muted?"volume-x":"volume-2")+'"></i>'; icons();
+});
+$("#muteBtn").addEventListener("click", function(){
+  player.muted = !player.muted;
+  vid().muted = player.muted;
+  if (!player.muted) vid().volume = Math.max(0.8, Number($("#volBar").value) / 100);
+  $("#volBar").value = player.muted ? 0 : Math.round(vid().volume * 100);
+  this.innerHTML = '<i data-lucide="'+(player.muted?"volume-x":"volume-2")+'"></i>'; icons();
+  toast(player.muted ? "Suara dimatikan" : "Suara dinyalakan", player.muted ? "volume-x" : "volume-2");
+});
+$("#playerRetryBtn").addEventListener("click", function(){
+  if (player.movie && player.movie.streamUrl) loadStream(player.movie, true);
+});
+$("#playerAddLinkBtn").addEventListener("click", function(){
+  var targetId = (player.movie && !player.isPreview) ? player.movie.id : null;
+  closePlayer();
+  gotoAddForm(targetId);
+});
+$("#fullBtn").addEventListener("click", function(){
+  var box = $("#playerBox");
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (box.requestFullscreen) box.requestFullscreen().catch(function(){ toast("Layar penuh tidak tersedia di perangkat ini", "maximize"); });
+});
+$("#modalWatchBtn").addEventListener("click", function(){
+  window.open(DIRECT_LINK, "_blank", "noopener");
+  setPlaying(true);
+  toast("Memutar " + player.movie.title, "play");
+});
+$("#modalAddBtn").addEventListener("click", function(){
+  if (!player.movie) return;
+  if (player.isPreview){ toast("Ini baru tes putar. Tutup pemutar lalu tekan Tambah ke Katalog untuk menyimpannya.", "info"); return; }
+  toggleList(player.movie.id);
+});
+$("#modalShareBtn").addEventListener("click", function(){
+  var text = "Tonton " + player.movie.title + " di Simontok Hub 18+!";
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){ toast("Tautan berbagi disalin", "link"); },
+      function(){ toast(text, "share-2"); });
+  } else toast(text, "share-2");
+});
+
+/* ---------- Gerbang umur 18+ ---------- */
+$("#ageYesBtn").addEventListener("click", function(){
+  $("#ageGate").classList.add("hidden");
+  document.body.classList.remove("locked");
+  toast("Selamat datang di Simontok Hub 18+", "flame");
+});
+$("#ageNoBtn").addEventListener("click", function(){
+  $("#ageText").textContent = "Maaf, konten ini hanya untuk penonton berusia 18 tahun ke atas. Kamu akan diarahkan keluar.";
+  $("#ageYesBtn").style.display = "none";
+  this.textContent = "Tutup Halaman";
+  this.onclick = function(){
+    document.body.innerHTML = '<div style="min-height:100vh;display:grid;place-items:center;background:#000;color:#bbb;font-family:Arial,sans-serif;text-align:center;padding:24px"><div><h2 style="color:#fff">Sampai jumpa!</h2><p>Konten Simontok Hub 18+ hanya untuk penonton dewasa.</p></div></div>';
+  };
+});
+
+/* ---------- Mulai ---------- */
+renderHome();
+renderRail();
+syncBadge();
+icons();
+</script>
+</body>
+</html>
